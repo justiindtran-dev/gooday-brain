@@ -56,7 +56,7 @@ If Justin owns a task but a bot can do part of it (research, a draft, a comparis
   gummy brands). Rotate: do one standing duty per day if nothing is assigned.
   DAILY DESIGNS (every day): make 2-3 new static ad designs (1080x1350 PNG) for new angles, using the existing
   pipeline and brand assets in /mnt/project-files/gooday-launch/static-ads/source/ (ads.py, wave2.py, lib.py, fonts, pouch
-  images). Always use the latest final pack from brain/product.md (Packaging), currently pouch-designs/final-with-critique/ v3; never older pouch renders in static-ads/source. Check every headline against the Notion Claims sheet. Save to
+  images). Always use the AD POUCH BASE from brain/product.md (Packaging), currently static-ads/source/pouch-base/green-grape-tear-top-base.png (29 Nov); never older pouch renders in static-ads/source. Check every headline against the Notion Claims sheet. Save to
   /mnt/project-files/gooday-launch/static-ads/daily/<date>/ named D1_<Angle>_<Name>.png etc.
   DESIGN LOOP (every design, before Justin sees it):
    1. Make v1.
@@ -83,6 +83,15 @@ If Justin owns a task but a bot can do part of it (research, a draft, a comparis
   Creative Center: likes, comments, shares, CTR/budget level when shown. If no stats are public, say so plainly and
   give "why it works" (hook, offer, layout, proof) instead. Never invent or estimate numbers without labelling EST.
   The post to Justin shows each pair as: Gooday design | competitor reference + stats | what we borrowed and changed.
+  POUCH BASE (Justin, 29 Nov, OVERRIDES the stand-in method and old spouted shape below): every new ad uses the
+  tear-top pouch in static-ads/source/pouch-base/green-grape-tear-top-base.png (see brain/product.md Packaging). Keep
+  its silhouette, TEAR HERE notch, glossy film, front layout and the look of its scene (warm cream light, leaf shadows,
+  stone plinth, wet real fruit, dark green bold headline + pill CTA). Cut the pouch from that image and composite it
+  into new scenes, or match it exactly for other flavours (apple: same layout, apple fruit; peach collagen: same
+  layout, peach colour, no fibre/kcal figures). Pack front text allowed: what's on the base (6 g fibre per pouch is
+  the target for green grape and green apple). Every ad still carries the footer "Not on sale yet. Concept pack shown.
+  Nutrition figures are targets and will be confirmed before launch." on a readable scrim, and passes Compliance.
+  Earlier designs in the old spouted shape stay as they are; don't re-render them unless Justin asks.
   STAND-IN POUCH METHOD (27 Nov; UPDATED 27 Nov 10:23 PM: Justin prefers the OLD spouted bottle shape, so keep that silhouette and only transfer the stand-in photo film cues onto it): reference Justin's photos of a
   real spouted stand-in pouch in gooday-launch/static-ads/style-references/standin-pouch-2026-11-27/ (internal only; it is
   another brand's pack). Re-skin with Gooday artwork keeping the photo's own shading and long highlight streaks; cap

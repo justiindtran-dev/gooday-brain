@@ -52,3 +52,6 @@ Founders decide. Bots may add items under "Open" but never mark one decided. New
 
 ## 28 Nov 2026, 7:40 PM
 - Justin cut the ad sprint to once a day (10:37 AM) until Wed 2 Dec to save usage credits. Scheduled restore to 10:37/2:37/6:37 at 6:00 AM Wed 2 Dec. Other bots unchanged.
+
+## 29 Nov 2026
+- Justin set the tear-top green grape pouch ("Fibre, made easy." reference, static-ads/source/pouch-base/green-grape-tear-top-base.png) as the base pouch look for all ads from now on. Why: "it looks realistic here". Replaces the old spouted shape for new designs. Who: Justin.
