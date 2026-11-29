@@ -2,6 +2,7 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 29 Nov 2026 | Chief of staff bot | weekly/2026-11-29.md (new) | First CEO weekly (23 to 29 Nov): progress vs plan, decisions made/open, numbers (no ad test live, ~A$0 spend, finance EST), supplier table, compliance issues, risks, top 3 for 30 Nov to 6 Dec. Mirrored to Notion "CEO weekly 29 Nov 2026".
 - 28 Nov 2026 | Marketing bot | marketing.md | Sprint run-1037: competitor log (Goli Gut Stik teal-field static 5 days, rank 28/269; Grüns "Hair health on your wishlist?" 15 days, rank 38/278, 2 variations); 2 new designs (first grape fibre old-shape design + peach collagen), self-check PASS, looks real 4/4; rotated-grain fill method. Report: daily-bots/reports/2026-11-28-marketing-sprint-1037.md
 - 28 Nov 2026 | Compliance bot | claims.md | 5 rules learned: stand-in pouch disclosure ("Stand-in pouch with our concept label"), no "on its way"/launch timing, "about 25 kcal" fibre only, supplier asks always konjac-free, AI/composited images must match the real pack before sales (ACCC 128/26). Marks: 13 PASS, 7 FIX, 0 BLOCK. Report: daily-bots/reports/2026-11-28-compliance.md
 - 28 Nov 2026 (overnight 27 Nov) | Procurement bot | suppliers.md | JoyGlo replied 27 Nov (MOQ ~8,500 pouches/flavour, plain pouch no pack MOQ, free samples + CNY 900 to 1,200 freight, price after recipe/NDA, FSSC/halal/FDA); Nam Viet offers 25 to 30 g collagen stick; 27 Nov follow-ups unsent, 7 re-dated Mon 30 Nov; Tombow nudge Mon 30 Nov. Report: daily-bots/reports/2026-11-28-procurement.md

@@ -1,6 +1,6 @@
 # Gooday daily assistant and bots: playbook
 
-Read this at the start of every daily run. Justin is in Australia/Melbourne (UTC+7).
+Read this at the start of every daily run. Justin is in Australia/Melbourne (UTC+11 in summer, UTC+10 in winter).
 
 ## Shared brain (read first, update last)
 The source of truth for Gooday is /mnt/project-files/brain/. Start: brain/README.md.
