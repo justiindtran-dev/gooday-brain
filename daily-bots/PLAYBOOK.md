@@ -36,6 +36,10 @@ The source of truth for Gooday is /mnt/project-files/brain/. Start: brain/README
   REFERENCE for each (see Marketing bot). Files go to static-ads/daily/<date>/run-<HHMM>/.
   TEMPORARY (Justin, 28 Nov, saving usage credits): 10:37 AM run only until Wed 2 Dec; 2:37 PM and 6:37 PM come back
   6:00 AM Wed 2 Dec. If 9+ designs are still unreviewed, skip the run and say so in the brief.
+  BACKLOG RULE (kept after 2 Dec, to save credits): any design run (4:58 AM or sprint) skips when 9+ designs are
+  still unreviewed by Justin, and the brief says so in one line. Runs resume as soon as he reviews or asks.
+  OUTAGE 30 Nov 10:37 AM to 2 Dec 12:05 AM: this session was down; missed runs were not replayed (see
+  reports/2026-12-02-catchup.md).
   30 Nov: the 4:58 AM run made the 2 designs on the new pouch base, so the 10:37 AM run that day is skipped.
 - 6:11 AM daily, REPORT: one combined report (see Outputs). Ops bot syncs the brain with GitHub.
 - Sunday 6:47 PM, CEO WEEKLY: Chief of staff bot writes the weekly summary for Justin and Kevin.

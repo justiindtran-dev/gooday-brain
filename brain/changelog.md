@@ -2,6 +2,7 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 2 Dec 2026 | Procurement bot | suppliers.md | 30 Nov follow-ups + Tombow nudge not sent; re-dated Wed 2 Dec ([10 g line]: "spout pouch" -> "pouch"). No new supplier mail. Report: daily-bots/reports/2026-12-02-procurement.md
 - 29 Nov 2026 | Competitor & pricing bot | customers-and-market.md | Swisse fibre gummy price anchor A$1.27/serve (CW) + Nourish jelly sachets at Costco AU. Report: daily-bots/reports/2026-11-30-competitor-pricing.md
 - 29 Nov 2026 | Procurement bot | suppliers.md | JoyGlo + Bionutricia replies sent by Justin 29 Nov; spout-vs-tear-top flag; status re-dated.
 - 29 Nov 2026 | Assistant | product.md, decisions.md, PLAYBOOK | Tear-top green grape pouch set as the base pouch for all ads (Justin).
