@@ -60,5 +60,5 @@ Founders decide. Bots may add items under "Open" but never mark one decided. New
 
 ## 3 Dec 2026
 - Justin put 3 of his own ad designs on the Miro board (static-ads/approved/2026-12-03/): "Wind down with Gooday" and "Good habits taste better" (grape MAGNESIUM SLEEP JELLY, purple tear-top pouch) and "Goodness to go." (peach pouch labelled Fibre + Greens, 6 g fibre). Who: Justin. Placed on Miro at x 7500/8500/9500, y 1100.
-- Open (not decided): is a magnesium sleep jelly a planned Gooday product? It's not in product.md or formulation.md yet.
+- Open (not decided): magnesium sleep jelly. Justin 3 Dec: "We were thinking of making a also magnesium one as well". Considering, not confirmed. Key risk: FSANZ only allows added minerals in listed food types (jelly isn't one), so likely TGA listed medicine or sports-food route; sleep claims not in FSANZ magnesium claims; melatonin is pharmacy-only in AU. Starter recipe sent in thread (Mg citrate ~100-150 mg elemental, optional glycine/tart cherry, gellan gel).
 - Open: is peach now a fibre + greens flavour? Until now peach was the collagen SKU (no fibre figure).
