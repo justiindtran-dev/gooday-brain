@@ -2,6 +2,7 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 4 Dec 2026, Inbox bot: decisions.md, new Open question on konjac handled on a supplier's premises (Tombow 3 Dec 7:17 PM reply: lines cleaned, factory keeps konjac); Gmail draft to Tombow (PASS, unsent) asks for cleaning-check method. suppliers.md already logged by Procurement bot, unchanged.
 - 4 Dec 2026 (night 3 Dec) | Nutritionist bot | formulation.md | New "Magnesium SKU (idea, 3 Dec)": Mg not allowed in general-food jelly; sports food (2.9.4) or TGA listed routes; draft 100 mg Mg citrate grape formula A$0.06 to 0.09 EST; no sleep claim under FSANZ. Report: daily-bots/reports/2026-12-04-nutritionist-magnesium.md
 - 3 Dec 2026 | Assistant | decisions.md, claims.md | Justin's 3 designs placed on Miro; open questions on magnesium sleep jelly and fibre peach; claim flags logged.
 - 2 Dec 2026 | Procurement bot | suppliers.md | 30 Nov follow-ups + Tombow nudge not sent; re-dated Wed 2 Dec ([10 g line]: "spout pouch" -> "pouch"). No new supplier mail. Report: daily-bots/reports/2026-12-02-procurement.md
