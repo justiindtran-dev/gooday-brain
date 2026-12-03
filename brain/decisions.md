@@ -57,3 +57,8 @@ Founders decide. Bots may add items under "Open" but never mark one decided. New
 
 ## 29 Nov 2026
 - Justin set the tear-top green grape pouch ("Fibre, made easy." reference, static-ads/source/pouch-base/green-grape-tear-top-base.png) as the base pouch look for all ads from now on. Why: "it looks realistic here". Replaces the old spouted shape for new designs. Who: Justin.
+
+## 3 Dec 2026
+- Justin put 3 of his own ad designs on the Miro board (static-ads/approved/2026-12-03/): "Wind down with Gooday" and "Good habits taste better" (grape MAGNESIUM SLEEP JELLY, purple tear-top pouch) and "Goodness to go." (peach pouch labelled Fibre + Greens, 6 g fibre). Who: Justin. Placed on Miro at x 7500/8500/9500, y 1100.
+- Open (not decided): is a magnesium sleep jelly a planned Gooday product? It's not in product.md or formulation.md yet.
+- Open: is peach now a fibre + greens flavour? Until now peach was the collagen SKU (no fibre figure).

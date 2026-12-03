@@ -63,3 +63,7 @@ Added 22 Nov 2026 by the Compliance bot. Unclear rulings: until answered, treat 
 - 27 Nov 2026 (Compliance bot): 2 rules added (collagen + training moment; small print readable on photo ads). Report: `../daily-bots/reports/2026-11-27-compliance.md`.
 - 25 Nov 2026 (Compliance bot): "Big 6"/6 g headlines PASS (number-led, no ranking); superlatives and competitor comparisons added to Red; 1 Open question. Report: `../daily-bots/reports/2026-11-25-compliance.md`.
 - 23 Nov 2026 (Compliance bot): 5 Open items added from the formula claims review (`../daily-bots/reports/2026-11-23-compliance.md`, "Formula claims (23 Nov)"). Confirmed rulings not changed.
+
+## Flags on Justin's 3 Dec designs (on Miro, internal only; check before any public use)
+- Magnesium sleep ads: "supports restful sleep", "helps you unwind", "support relaxation and a better night's sleep", "for relaxation and restful sleep" are health claims. FSANZ Schedule 4 magnesium claims cover things like normal muscle and nerve function and energy production, not sleep or relaxation, so these likely need a high-level/self-substantiated pathway or rewording. Both sleep ads also lack the not-on-sale footer.
+- Peach ad: shows "6 g fibre per pouch" and "Fibre + Greens" on peach; claims.md so far allows fibre figures only on green grape/green apple. Footer present (good).
