@@ -2,6 +2,9 @@
 
 Read this at the start of every daily run. Justin is in Australia/Melbourne (UTC+11 in summer, UTC+10 in winter).
 
+ATTACHMENTS (3 Dec 2026): the bot thread hit its 96-file attachment limit. Until a new thread is set up, link files by
+path in post_message text (e.g. [name](/mnt/project-files/...)) instead of attached_outputs.
+
 ## Shared brain (read first, update last)
 The source of truth for Gooday is /mnt/project-files/brain/. Start: brain/README.md.
 - BEFORE working: every bot reads brain/README.md, brain/decisions.md, and the page for its area:
