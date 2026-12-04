@@ -1,0 +1,209 @@
+{
+  "_note": "One entry per SKU. Pack text here drives tools/build_masters.py; ad copy and claim limits drive the generator. Change a figure here, rebuild masters, and every creative follows. Status 'internal' = never auto-approved for Miro or publication.",
+  "grape_fibre": {
+    "label": "Green grape fibre",
+    "status": "active",
+    "master": "assets/masters/pouch_grape_fibre.png",
+    "is_original": true,
+    "flavour": "Green grape",
+    "line": "Fibre + greens jelly",
+    "pack": {
+      "pill": "FIBRE + GREENS JELLY",
+      "big": "6 g",
+      "word": "fibre",
+      "small": "per pouch",
+      "flavour": "Green grape"
+    },
+    "palette": {
+      "film": [
+        88,
+        170,
+        110
+      ],
+      "ink": [
+        18,
+        58,
+        32
+      ],
+      "cream": [
+        247,
+        242,
+        222
+      ],
+      "accent": [
+        88,
+        170,
+        110
+      ],
+      "field": [
+        36,
+        92,
+        54
+      ],
+      "headline": [
+        22,
+        74,
+        38
+      ],
+      "underline": [
+        150,
+        196,
+        60
+      ],
+      "cta": [
+        22,
+        74,
+        38
+      ]
+    },
+    "hue_family": [
+      60,
+      170
+    ],
+    "facts": {
+      "fibre_g": 6,
+      "kcal_about": 25,
+      "sugar_under_g": 2
+    },
+    "allowed_numbers": [
+      "6 g fibre",
+      "6 g",
+      "25 kcal",
+      "2 g sugar"
+    ],
+    "notes": "Exact original pouch: Justin's 29 Nov AD POUCH BASE (brain/product.md). Never redraw; only cut out."
+  },
+  "peach_collagen": {
+    "label": "Peach collagen",
+    "status": "active",
+    "master": "assets/masters/pouch_peach_collagen.png",
+    "is_original": false,
+    "flavour": "Peach",
+    "line": "Collagen jelly",
+    "pack": {
+      "pill": "COLLAGEN JELLY",
+      "big": "5 g",
+      "word": "collagen",
+      "small": "per pouch",
+      "flavour": "Peach"
+    },
+    "palette": {
+      "film": [
+        238,
+        122,
+        92
+      ],
+      "ink": [
+        58,
+        28,
+        22
+      ],
+      "cream": [
+        251,
+        232,
+        210
+      ],
+      "accent": [
+        228,
+        98,
+        72
+      ],
+      "field": [
+        176,
+        62,
+        46
+      ],
+      "headline": [
+        190,
+        70,
+        50
+      ],
+      "underline": [
+        240,
+        128,
+        96
+      ],
+      "cta": [
+        190,
+        70,
+        50
+      ]
+    },
+    "hue_family": [
+      0,
+      50
+    ],
+    "facts": {
+      "collagen_g": 5
+    },
+    "allowed_numbers": [
+      "5 g collagen",
+      "5 g"
+    ],
+    "notes": "Peach = collagen per the 23 Nov Round 3 decision. OPEN: Justin's 3 Dec peach ad used Fibre + Greens; decisions.md asks whether peach moves to fibre. Change pack + facts here if he decides. No kcal line until tested (claims.md 28 Nov)."
+  },
+  "magnesium": {
+    "label": "Magnesium (concept)",
+    "status": "internal",
+    "master": "assets/masters/pouch_magnesium.png",
+    "is_original": false,
+    "flavour": "Grape",
+    "line": "Magnesium jelly",
+    "pack": {
+      "pill": "MAGNESIUM JELLY",
+      "big": "Mg",
+      "word": "magnesium",
+      "small": "grape jelly",
+      "flavour": "Grape"
+    },
+    "palette": {
+      "film": [
+        126,
+        80,
+        166
+      ],
+      "ink": [
+        38,
+        22,
+        64
+      ],
+      "cream": [
+        232,
+        222,
+        246
+      ],
+      "accent": [
+        150,
+        110,
+        205
+      ],
+      "field": [
+        62,
+        38,
+        98
+      ],
+      "headline": [
+        62,
+        38,
+        98
+      ],
+      "underline": [
+        170,
+        140,
+        220
+      ],
+      "cta": [
+        62,
+        38,
+        98
+      ]
+    },
+    "hue_family": [
+      250,
+      320
+    ],
+    "facts": {},
+    "allowed_numbers": [],
+    "notes": "Not decided (decisions.md 3 Dec). FSANZ doesn't permit added minerals in jelly as a general food; sleep/relax claims are not FSANZ magnesium claims. Purple grape look follows Justin's 3 Dec designs. Creatives are made for internal review only and are never auto-approved."
+  }
+}
