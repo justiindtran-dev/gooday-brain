@@ -1,0 +1,49 @@
+{
+  "_note": "Pre-vetted Green copy (brain/claims.md). '|' = line break. 'u' = word(s) that get the hand-drawn underline. 'ref' = the competitor ad whose structure inspired it (structure only; logged in brain/marketing.md). Every line is still checked by claims.py on every run, so a bad edit here is caught, not published. Templates combine slots into new lines; they are checked the same way.",
+  "ctas": ["Join the waitlist", "Get on the waitlist", "Save my spot"],
+  "skus": {
+    "grape_fibre": {
+      "headlines": [
+        {"t": "Fibre, made easy.", "u": "easy", "sub": "6 g fibre. One little pouch.", "ref": "Justin base ad 29 Nov; HUM two-beat 'Category, twist.' (141 days)"},
+        {"t": "No mixing.|No shaker.|Just squeeze.", "u": "squeeze.", "ref": "Justin 4 Dec reference; DAVID three beats (203 days)"},
+        {"t": "A little treat.|A daily habit.", "u": "habit.", "ref": "Justin 4 Dec reference; Grüns taste-first (~129 days)"},
+        {"t": "Goodness|to go.", "u": "go.", "ref": "Justin 3 Dec 'Goodness to go.'; BruMate take-anywhere (454 days)"},
+        {"t": "Fibre: yes.|Shaker: no.", "u": "no.", "ref": "AG1 two-line contrast (4 variants)"},
+        {"t": "Tear. Squeeze.|Done.", "u": "Done.", "ref": "DAVID three beats (203 days)"},
+        {"t": "Scoops|are over.", "u": "over.", "ref": "Everydaze product-with-fruit (72 days)"},
+        {"t": "6 g fibre.|0 scoops.", "u": "0 scoops.", "ref": "DAVID number line (203 days)"},
+        {"t": "Fibre,|squeezed.", "u": "squeezed.", "ref": "Vital Proteins two-beat slogan (168 days)"},
+        {"t": "Skip|the glass.", "u": "glass.", "ref": "Bloom can-among-fruit (28 days)"}
+      ],
+      "subs": ["6 g fibre per pouch.", "6 g fibre. About 25 kcal.", "Squeeze and go.", "No mixing, no shaker.", "Fits in your bag.", "Made for your daily fibre habit."],
+      "chips": ["6 g fibre", "About 25 kcal", "No shaker", "Squeeze and go", "Fits in your bag"],
+      "templates": {"a": ["Fibre", "Your fibre habit", "Green grape fibre"], "b": ["made easy", "squeezed", "to go", "sorted", "minus the shaker", "in your bag"]}
+    },
+    "peach_collagen": {
+      "headlines": [
+        {"t": "5 g collagen.|Zero shaker.", "u": "Zero shaker.", "ref": "Approved 25 Nov D2; Vital Proteins two-beat (168 days)"},
+        {"t": "Collagen,|squeezed.", "u": "squeezed.", "ref": "Vital Proteins two-beat slogan (168 days)"},
+        {"t": "Peach, sliced.|Collagen, squeezed.", "u": "squeezed.", "ref": "LMNT full-stop statement on a flavour field"},
+        {"t": "Collagen|to go.", "u": "go.", "ref": "BruMate take-anywhere (454 days)"},
+        {"t": "No scoops.|Just peach.", "u": "peach.", "ref": "DAVID beats (203 days)"},
+        {"t": "A little treat.|A daily habit.", "u": "habit.", "ref": "Justin 4 Dec reference"},
+        {"t": "Skip|the glass.", "u": "glass.", "ref": "Bloom can-among-fruit (28 days)"},
+        {"t": "Tear. Squeeze.|Done.", "u": "Done.", "ref": "DAVID three beats (203 days)"}
+      ],
+      "subs": ["5 g collagen per pouch.", "Made with Kakadu plum.", "Squeeze and go.", "No mixing, no shaker.", "In your gym bag."],
+      "chips": ["5 g collagen", "Made with Kakadu plum", "No shaker", "Squeeze and go"],
+      "templates": {"a": ["Collagen", "Peach collagen"], "b": ["squeezed", "to go", "sorted", "minus the shaker", "in your bag"]}
+    },
+    "magnesium": {
+      "headlines": [
+        {"t": "Magnesium,|squeezed.", "u": "squeezed.", "ref": "Vital Proteins two-beat slogan (168 days)"},
+        {"t": "Meet the|purple one.", "u": "purple one.", "ref": "Bloom 'Introducing…' launch line (216 days)"},
+        {"t": "Tear. Squeeze.|Done.", "u": "Done.", "ref": "DAVID three beats (203 days)"},
+        {"t": "Grape,|in a pouch.", "u": "pouch.", "ref": "OLIPOP product among its fruit"}
+      ],
+      "subs": ["In development.", "No mixing, no shaker.", "Squeeze and go."],
+      "chips": ["Grape flavour", "No shaker", "Squeeze and go"],
+      "templates": {"a": ["Magnesium", "Grape"], "b": ["squeezed", "in a pouch", "minus the shaker"]}
+    }
+  }
+}

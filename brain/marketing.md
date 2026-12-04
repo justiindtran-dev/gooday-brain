@@ -27,6 +27,9 @@
 - Create Meta ad account and pixel, make one test signup.
 - Phone clips or photos of a mock-up pouch.
 
+## Creative system (4 Dec 2026)
+Zero-cost ad generator in `../gooday-launch/creative-system/` (README there): Justin's ChatGPT backgrounds go in `input/backgrounds/`; each run makes 1080x1350 + 1080x1920 creatives in 6 layouts adapted from the competitor patterns above (structure only), checks claims and scores them. Miro uploads (Justin's rule, 4 Dec): only ads Justin names, to his "Jelly Pouch" board, frame "Own Ad Concepts".
+
 ## Competitor ad library
 Long-running ads usually mean profitable ads. We adapt the idea (hook structure, layout, format) only: never their images, logos, mascots, exact wording or branding, and never name a competitor in an ad. Run lengths are from third-party trackers (Meta Ad Library pages block bots); treat as EST until checked by hand.
 

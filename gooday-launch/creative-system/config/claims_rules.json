@@ -1,0 +1,164 @@
+{
+  "_source": "brain/claims.md (master). If claims.md changes, update this file in the same commit. Patterns are case-insensitive regular expressions. BLOCK = never show; FIX = not Green yet (Amber/Open), rewrite before approval.",
+  "required_footer": "Not on sale yet. Concept pack shown. Nutrition figures are targets and will be confirmed before launch.",
+  "block": [
+    {
+      "re": "replaces? (your )?multivitamin",
+      "why": "Red: format"
+    },
+    {
+      "re": "zero calorie|guilt[- ]free|burns? calories",
+      "why": "Red: calories"
+    },
+    {
+      "re": "bloat|heals? (your )?gut|detox|cleanse",
+      "why": "Red: fibre/gut"
+    },
+    {
+      "re": "better gut|in 7 days|probiotic",
+      "why": "Red: gut"
+    },
+    {
+      "re": "glow(ing)? skin|thicker hair|wrinkle|repairs? joints|joint",
+      "why": "Red: collagen benefit"
+    },
+    {
+      "re": "immun|prevents? colds?",
+      "why": "Red: vitamin C/immunity"
+    },
+    {
+      "re": "faster recovery|recover(y)?|builds? muscle|soreness",
+      "why": "Red: recovery"
+    },
+    {
+      "re": "curbs? cravings|appetite|keeps? you full|feel full",
+      "why": "Red/Amber: fullness"
+    },
+    {
+      "re": "weight[- ]loss|lose weight|fat[- ]burn|slimming|lose \\d+ ?kg|metabolism",
+      "why": "Red: weight"
+    },
+    {
+      "re": "ozempic|wegovy|mounjaro|glp-?1",
+      "why": "Red: drugs"
+    },
+    {
+      "re": "before (and|&) after|results in \\d+",
+      "why": "Red: results"
+    },
+    {
+      "re": "sold out|selling fast|only \\d+ left|last chance|hurry",
+      "why": "Red: fake scarcity"
+    },
+    {
+      "re": "better than|alternative to|ag1|gr[uü]ns|bloom|vital proteins|metamucil|benefiber",
+      "why": "Red: competitor comparison"
+    },
+    {
+      "re": "#1|number one|\\b(most|highest|best)\\b",
+      "why": "Red: superlative (25 Nov)"
+    },
+    {
+      "re": "struggling|do you have|are you (tired|bloated)|your (body|skin|gut) (needs|is)",
+      "why": "Meta personal attributes"
+    },
+    {
+      "re": "coming soon|on its way|launching (in |this )?\\w+|arrives? (in|this)",
+      "why": "Supply timing (28 Nov): say 'in development'"
+    },
+    {
+      "re": "buy now|shop now|order now|add to cart|\\$\\d|a\\$\\d|price",
+      "why": "Not on sale: no sale CTA or price"
+    },
+    {
+      "re": "sleep|restful|relax|unwind|calm|stress|anxiety|cramp|nerve|muscle function",
+      "why": "Magnesium/sleep health claim (claims.md 3 Dec flags)"
+    },
+    {
+      "re": "konjac",
+      "why": "Never mention konjac in ads (28 Nov)"
+    },
+    {
+      "re": "nature'?s",
+      "why": "Red: 'nature's X' drug-style framing"
+    }
+  ],
+  "fix": [
+    {
+      "re": "good source of|source of protein|high in",
+      "why": "Amber: content claim tier, consultant first"
+    },
+    {
+      "re": "laxation|regular(ity)?|digest",
+      "why": "Amber: digestive health claim"
+    },
+    {
+      "re": "low sugar",
+      "why": "Amber: low sugar condition"
+    },
+    {
+      "re": "superfood",
+      "why": "Open: consultant question 22 Nov"
+    },
+    {
+      "re": "daily greens|your greens",
+      "why": "Open: ~2 g greens"
+    },
+    {
+      "re": "gentle on|gentle fib",
+      "why": "Open: 25 Nov question"
+    },
+    {
+      "re": "prebiotic",
+      "why": "Open: 22 Nov question"
+    },
+    {
+      "re": "\\bgut\\b",
+      "why": "Open: playful gut lines (22 Nov question)"
+    },
+    {
+      "re": "be (the )?first",
+      "why": "Only if the waitlist really gets first notice (28 Nov)"
+    },
+    {
+      "re": "vitamin c",
+      "why": "Amber: vitamin C claims need 10% RDI and consultant"
+    }
+  ],
+  "sku_numbers": {
+    "_note": "Every 'N g <nutrient>' or 'N kcal' in copy must match the SKU's facts. Anything else is BLOCK.",
+    "patterns": [
+      {
+        "re": "(\\d+(?:\\.\\d+)?) ?g (?:of )?fib(?:re|er)",
+        "fact": "fibre_g"
+      },
+      {
+        "re": "(\\d+(?:\\.\\d+)?) ?g (?:of )?collagen",
+        "fact": "collagen_g"
+      },
+      {
+        "re": "(\\d+(?:\\.\\d+)?) ?kcal",
+        "fact": "kcal_about"
+      },
+      {
+        "re": "under (\\d+(?:\\.\\d+)?) ?g (?:of )?sugar",
+        "fact": "sugar_under_g"
+      }
+    ]
+  },
+  "sku_words": {
+    "_note": "Words that may only appear for the listed SKUs.",
+    "fib(re|er)": [
+      "grape_fibre"
+    ],
+    "collagen|kakadu": [
+      "peach_collagen"
+    ],
+    "magnesium|\\bmg\\b": [
+      "magnesium"
+    ],
+    "greens": [
+      "grape_fibre"
+    ]
+  }
+}
