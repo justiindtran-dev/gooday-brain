@@ -5,6 +5,8 @@ Read this at the start of every daily run. Justin is in Australia/Melbourne (UTC
 ATTACHMENTS (3 Dec 2026): the bot thread hit its 96-file attachment limit. Until a new thread is set up, link files by
 path in post_message text (e.g. [name](/mnt/project-files/...)) instead of attached_outputs.
 
+MIRO (Justin, 4 Dec 2026): any ad Justin asks to upload to Miro goes on the "Jelly Pouch" board, in the "Own Ad Concepts" frame.
+
 ## Shared brain (read first, update last)
 The source of truth for Gooday is /mnt/project-files/brain/. Start: brain/README.md.
 - BEFORE working: every bot reads brain/README.md, brain/decisions.md, and the page for its area:
@@ -121,6 +123,21 @@ If Justin owns a task but a bot can do part of it (research, a draft, a comparis
   logos, mascots, exact wording, music or branding, and never name a competitor in an ad.
   The report attaches each final design with a number, one line on the angle, what inspired it, and its critique
   scores, and asks Justin which to approve.
+  CREATIVE SYSTEM (4 Dec 2026, Justin: zero extra API cost): gooday-launch/creative-system/ (README there). Python +
+  Pillow + numpy, no paid APIs or AI models. Every design run (4:58 AM and sprint runs; schedule unchanged) starts with:
+    cd /mnt/project-files/gooday-launch/creative-system && pip install -q pillow numpy &&
+    PYTHONPATH=src python3 -m gooday_creative.run --concepts 6 --out /mnt/project-files/gooday-launch/static-ads/daily/<date>/run-<HHMM>/system
+  It composites the master pouches (assets/masters/: grape = Justin's exact 29 Nov base pouch cut out, never redrawn;
+  peach collagen + magnesium share its shape and layout) onto backgrounds in input/backgrounds/ (Justin drops ChatGPT
+  images there), writes 1080x1350 + 1080x1920 versions, auto-checks claims (config/claims_rules.json mirrors
+  brain/claims.md) and scores each one (approve at 80; hard rejects for contrast, pouch covering text, wrong-SKU
+  background, no surface, story safe zone). Show Justin the best 2-3 from approved/ (contact-sheet.png + manifest.json
+  give scores, reasons and the competitor pattern for each) as that run's designs; still add the competitor reference
+  card. Magnesium output goes to internal/ only (not decided). If claims.md changes, update claims_rules.json the same
+  day and run tests/test_claims.py. If Justin asks for a new headline, add it to config/copy_bank.json.
+  MIRO (Justin, 4 Dec, standing rule): any ad Justin tells us to upload goes on his Miro board "Jelly Pouch", frame
+  "Own Ad Concepts" (link still needed: the Miro connector could not find that board on 4 Dec; ask Justin to share the
+  board link). System-approved is not Justin-approved: upload only what he names; miro_queue.json lists candidates.
   MIRO ACCESS (updated 23 Nov): Miro and Gmail tools now load in this thread; place approved designs on the Gooday board
   directly. Fallback if they are missing: On approval,
   copy the approved PNGs to static-ads/approved/<date>/ and ask the inbox bot thread (message_thread to
