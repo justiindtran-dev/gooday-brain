@@ -2,6 +2,7 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 5 Dec 2026 | Nutritionist bot | formulation.md, claims.md, customers-and-market.md, decisions.md | Energy jelly assessed: sports-food route only (Std 2.9.4, caffeine ≤200 mg/day since P1056, 9 Jun 2026); 3 draft formulas; supplier fit; ad claims for the waitlist test; verdict WAIT (test in ads first); new Open decision. Report: daily-bots/reports/2026-12-05-nutritionist-energy-jelly.md
 - 5 Dec 2026, Inbox bot: suppliers.md, JoyGlo outreach row: Gmail reply draft (draft C wording, PASS, unsent) created on Eloise's 4 Dec email; Notion task added. No other supplier or consultant mail. Report: daily-bots/reports/2026-12-05-inbox.md
 - 4 Dec 2026, Creative system thread (Justin's ask): new gooday-launch/creative-system/ (zero-cost Pillow ad generator: master pouches, background input folder, 6 layouts, feed + story, claims gate, auto-scoring); daily-bots/PLAYBOOK.md Marketing bot section updated (CREATIVE SYSTEM + Miro 'Jelly Pouch' board rule); marketing.md and product.md pointers added. Peach kept as collagen per 23 Nov decision (open question unchanged).
 - 4 Dec 2026, Inbox bot: decisions.md, new Open question on konjac handled on a supplier's premises (Tombow 3 Dec 7:17 PM reply: lines cleaned, factory keeps konjac); Gmail draft to Tombow (PASS, unsent) asks for cleaning-check method. suppliers.md already logged by Procurement bot, unchanged.

@@ -67,3 +67,8 @@ Added 22 Nov 2026 by the Compliance bot. Unclear rulings: until answered, treat 
 ## Flags on Justin's 3 Dec designs (on Miro, internal only; check before any public use)
 - Magnesium sleep ads: "supports restful sleep", "helps you unwind", "support relaxation and a better night's sleep", "for relaxation and restful sleep" are health claims. FSANZ Schedule 4 magnesium claims cover things like normal muscle and nerve function and energy production, not sleep or relaxation, so these likely need a high-level/self-substantiated pathway or rewording. Both sleep ads also lack the not-on-sale footer.
 - Peach ad: shows "6 g fibre per pouch" and "Fibre + Greens" on peach; claims.md so far allows fibre figures only on green grape/green apple. Footer present (good).
+
+## Energy jelly ads (5 Dec 2026, Nutritionist bot; FLAG FOR COMPLIANCE before use)
+- Caffeinated jelly is legal only as a **formulated supplementary sports food** (Std 2.9.4), so ads must frame it for sport (gym, running, cycling) and target 18+. Report: `../daily-bots/reports/2026-12-05-nutritionist-energy-jelly.md` §5.
+- OK (pending Compliance): "Pre-workout jelly", "100 mg caffeine per pouch", "natural caffeine from coffee beans" (if green coffee is used), "under 1 g sugar", plus small print **"Contains caffeine. Not suitable for children under 15 or pregnant or breastfeeding women."** and the not-on-sale footer.
+- Not OK: "boosts energy", "beats the 3 pm slump", focus, alertness, performance, endurance (no Sch 4 claim for caffeine; 2.9.4—7 bans performance links), comparisons with coffee or other gels, office/everyday targeting, "energy" on a near-zero-kJ pouch.
