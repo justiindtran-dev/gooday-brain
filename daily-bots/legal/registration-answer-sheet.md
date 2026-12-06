@@ -1,76 +1,98 @@
-# Answer sheet: director IDs, Pty Ltd, ABN/TFN/GST, business name
+# Answer sheet: set up Gooday's ABN (Pty Ltd + ABN + TFN + GST + business name)
 
-**PREPARATION ONLY. NOT TAX OR LEGAL ADVICE.** Legal & admin bot, 23 Nov 2026. These are suggested answers for the fields on the official forms, so Justin (or the accountant) can fill them in quickly. **Bots never file anything.** Personal details (TFNs, dates of birth, home addresses, ID numbers, director IDs) are left as `[PERSONAL: fill in on the form only]`. **Never type them into this file or the brain.**
+**PREPARATION ONLY. NOT TAX OR LEGAL ADVICE.** Legal & admin bot. v1 23 Nov 2026; **v2 6 Dec 2026** (Justin asked the bot to "set up our ABN"). Suggested answers for every field, so Justin can fill the forms in one sitting. **Bots never file anything:** the ABN can only be lodged by a person signing in with their own myID (Digital ID). Personal details (TFNs, dates of birth, home addresses, ID numbers, director IDs) are left as `[PERSONAL: fill in on the form only]`. **Never type them into this file or the brain.**
 
-Confirm the structure first (open decision in `brain/decisions.md`). This sheet assumes **Option A: a Pty Ltd owned by Justin and Kevin**. A sole-trader version is at the end.
+Fees checked 6 Dec 2026 ([business.gov.au, changes from 1 Jul 2026](https://business.gov.au/news/changes-for-businesses-from-1-july-2026)): company registration **A$636**, Pty Ltd annual review **A$342/yr**, business name **A$47 (1 yr) / A$108 (3 yr)**. ABN, TFN, GST and director IDs are **free**.
 
-Order: 1) director IDs → 2) company (ACN) → 3) ABN + TFN + GST → 4) business name (if needed) → 5) bank account.
+## Which structure (decide before you start)
 
-## 1. Director ID (each founder, separately)
-Where: [ABRS director ID](https://www.abrs.gov.au/director-identification-number) (online via the myID app, "Standard" strength or higher). Free.
+| | A) Pty Ltd, Justin + Kevin (**recommended**) | B) Sole trader (Justin only) | C) Partnership (Justin + Kevin) |
+|---|---|---|---|
+| ABN path | Director IDs → company (ACN) → company ABN | Personal ABN, today | Partnership ABN (needs a partnership agreement) |
+| Cost now | A$636 + A$342/yr + accountant for the tax return | A$0 | A$0 (+ agreement) |
+| Liability for a bad batch or claim | Company's (limited) | Justin's personal assets | Both founders personally, for each other's acts too |
+| Kevin's share and vesting | Shares + vesting, clean | Not possible; if you share profits the law likely treats it as a partnership anyway | By agreement only, messy to unwind |
+| Later | Ready for investors, supplier contracts, US subsidiary | Must move everything into a company later (CGT, IP, domain, TM, contracts) | Same as B |
+
+**Recommendation: A, Pty Ltd.** Two founders, a food product with product-liability and claims risk, supplier contracts and an NDA coming, and a planned equity split with vesting all point to a company. The extra cost is about A$1k a year. B only makes sense if Justin wants an ABN this week for something small and accepts redoing it later. An accountant should confirm (tax, trust shareholders), but you don't need to wait for that to get director IDs.
+
+---
+
+## Step-by-step lodging (Option A)
+
+You need: the myID app at **Standard** strength (passport or driver licence + Medicare card), about 60 minutes, a card for A$636 (+ A$47), and Kevin reachable on his phone.
+
+1. **Director IDs (each founder, ~10 min each, free).** Justin and Kevin each sign in at [ABRS: apply for a director ID](https://www.abrs.gov.au/director-identification-number) with their own myID. You need one before you can be named as a director. Save the 15-digit ID in a password manager.
+2. **Check the company name** on [ASIC Connect](https://connectonline.asic.gov.au/) ("Organisation and business names" search). See section 2 for the choice.
+3. **Agree the shareholding** (term sheet: `cofounder-term-sheet-draft.md`) and get **Kevin's written consent** to be a director and shareholder (a signed note or email). Keep it on file. ASIC requires consent before you lodge.
+4. **Register everything in one go** at the [Business Registration Service](https://register.business.gov.au/) (business.gov.au). Sign in with myID, choose **Company**, then tick: company registration, **ABN**, **TFN**, **GST**, and **business name** (only if trading as "Gooday" under a different company name and the name is confirmed). Fill it in from sections 2 to 4 below. Pay A$636 (+ A$47).
+   - Alternative: register the company at [ASIC: register a company](https://www.asic.gov.au/for-business-and-companies/companies/register-a-company/), then apply for the ABN, TFN and GST at [ABR: apply for an ABN](https://www.abr.gov.au/business-super-funds-charities/applying-abn) with the new ACN. An accountant or online provider can also do it all (EST A$700 to 1,000, usually with a constitution).
+5. **Save the results:** ACN and certificate (immediately), ABN (often immediately; up to 28 days if the ATO checks), the ASIC corporate key (keep secret), TFN by post. The ACN and ABN are public numbers, so add them to `brain/company.md`. **Nothing else** goes in the brain.
+6. **Business name (if not done in step 4):** [ASIC: register a business name](https://asic.gov.au/for-business/registering-a-business-name/), holder = the company, 1 year, A$47.
+7. **Bank account** in the company's name (section 5).
+8. **Then:** tell the Legal & admin bot it's done (it updates `brain/legal.md`), give the accountant the ABN, set up Xero/MYOB, and diarise the first BAS.
+
+### If you choose B (sole trader) instead
+Sign in at [ABR: apply for an ABN](https://www.abr.gov.au/business-super-funds-charities/applying-abn) with myID → entity type **Individual / sole trader** → use the section 3 answers with Justin's own TFN (on the form only) and today's start date. GST and business name as below, with Justin as the holder. Don't describe Kevin as sharing profits, or it is likely a partnership.
+
+---
+
+## 1. Director ID (each founder)
+| Field | Answer |
+|---|---|
+| Sign-in | Each founder's own myID (Standard). `[PERSONAL]` |
+| TFN or ATO verification details | `[PERSONAL: fill in on the form only]` |
+| Result | 15-digit director ID. Password manager, **not** the brain |
+
+## 2. Company registration
 | Field | Suggested answer |
 |---|---|
-| Identity | Through myID (each founder signs in themselves). `[PERSONAL]` |
-| TFN / ATO verification details | `[PERSONAL: fill in on the form only]` |
-| Result | A 15-digit director ID. Store it in a password manager, **not** in the brain |
-
-## 2. Register a proprietary company (ASIC Form 201, or through an online provider or accountant)
-Where: [ASIC: register a company](https://asic.gov.au/for-business/registering-a-company/). Fee **A$636** from 1 Jul 2026 ([source](https://smartersmsf.com/2026/06/asic-fees-from-1-july-2026/)). Online providers charge more (EST A$700 to 1,000 all-in, often including a constitution).
-| Field | Suggested answer / options |
-|---|---|
-| Company name | Check availability first on [ASIC Connect](https://connectonline.asic.gov.au/). Options: "Gooday Foods Pty Ltd", "Gooday Brands Pty Ltd" or "Gooday Wellness Pty Ltd" (avoid "Health", which implies TGA products). "Gooday Australia Group Pty Ltd" is already taken. Or register an **ACN-only name** ("123 456 789 Pty Ltd") until the brand name is final ([brand.md](../../brain/brand.md)). **Suggested EST: a neutral name such as "[Founders' initials] Foods Pty Ltd"**, so a rebrand doesn't need a company name change; then register "Gooday" as a business name |
+| Company name | **Recommended: a neutral name**, e.g. "`[Founders' initials]` Foods Pty Ltd", or ACN-only ("123 456 789 Pty Ltd"), because "Gooday" is still a working name (open in decisions.md; TM risk in [brand.md](../../brain/brand.md)). Then register "Gooday" as a business name. If you confirm Gooday first, "Gooday Foods Pty Ltd" works (check availability; "Gooday Australia Group Pty Ltd" is taken; avoid "Health") |
 | Company type | Proprietary company limited by shares |
 | Special purpose? | No |
-| Governance | A) the replaceable rules only · B) **a constitution** (recommended EST; a provider or lawyer supplies one; pair it with the shareholders agreement) |
-| Registered office | `[PERSONAL or accountant's office address]`. If using a home address, consider the accountant's office for privacy (with their written consent) |
+| Governance | **Constitution** (recommended; a provider or lawyer supplies one, and it pairs with the shareholders agreement). Replaceable rules are the free fallback |
+| Registered office | `[PERSONAL]` home address, or the accountant's office with their written consent (more private) |
 | Principal place of business | `[Melbourne, VIC address]` `[PERSONAL]` |
-| Directors | Justin and Kevin: full name, date and place of birth, residential address, **director ID** `[PERSONAL: fill in on the form only]` |
-| Secretary | Optional for a Pty Ltd. Leave blank, or appoint one founder |
+| Occupy the address? | Yes if it's yours; if not, name the occupier and keep their consent |
+| Directors | Justin and Kevin: full name, date and place of birth, residential address, director ID `[PERSONAL: on the form only]` |
+| Secretary | None (optional for a Pty Ltd) |
 | Ultimate holding company | None |
 | Share class | ORD (ordinary) |
-| Shares issued | Per the co-founder term sheet, e.g. **10,000,000 ORD** total at A$0.0001 each (A$1,000 total) or 100 shares at A$1 each. Example 50/50: Justin 5,000,000 / Kevin 5,000,000. `[confirm split]` |
-| Amount paid / unpaid | Fully paid `[A$____]` |
-| Beneficially owned? | Yes (unless held via a trust, so ask the accountant) |
-| Consents | Each director and member must have given consent **before** you lodge (keep the signed consents on file) |
+| Shares | **10,000,000 ORD at A$0.0001 = A$1,000** (or 100 at A$1 = A$100). Split per the term sheet, e.g. 50/50: Justin 5,000,000, Kevin 5,000,000 `[confirm split]` |
+| Amount paid / unpaid | Fully paid, `[A$____]` |
+| Beneficially owned? | Yes (unless a family trust holds the shares; ask the accountant first) |
+| Consents | Justin's and Kevin's written consent, obtained before lodging |
 
-After registration: you get the **ACN**, the certificate of registration, and the corporate key (keep the key secret). Set up the company register and record the shareholders agreement.
-
-## 3. ABN + company TFN + GST (one online application)
-Where: [Australian Business Register](https://www.abr.gov.au/business-super-funds-charities/applying-abn). Free.
+## 3. ABN + company TFN + GST
 | Field | Suggested answer |
 |---|---|
 | Entity type | Australian private company |
-| ACN | `[from step 2]` |
-| Are you carrying on an enterprise? | **Yes**: preparing to launch a food product (supplier sourcing, brand and website). Evidence: the waitlist, the plan and supplier research |
-| Main business activity | "Online retailer and importer of packaged food (fibre and collagen jelly)" |
-| ANZSIC code (EST, choose the closest) | **4310 Non-store retailing** (online retail). Alternative: 3609 Other goods wholesaling, or 1199 Other food product manufacturing n.e.c. (ask the accountant) |
-| Business start date | `[date of company registration]` |
-| Business location | `[principal place of business: Melbourne, VIC]` `[PERSONAL]` |
-| Contact | Company email goodaysportsjelly@gmail.com (or the future domain email); phone `[____]` |
-| Associates (directors) | Justin, Kevin `[PERSONAL details on the form only]` |
-| Apply for a TFN for the company? | **Yes** |
-| Register for GST? | **Suggested EST: Yes, now** (voluntary below A$75k), to claim GST on startup costs and import GST. Accountant to confirm |
-| GST accounting basis | Cash (small business, if eligible) |
-| BAS reporting period | Quarterly; monthly gets the import GST refunded faster |
-| PAYG withholding | No (no employees yet) |
-| Fuel tax credits, wine tax, luxury car tax | No |
+| ACN | `[from section 2; filled in automatically in BRS]` |
+| Carrying on an enterprise? | **Yes**: preparing to launch a packaged food product (supplier RFQs since 23 Nov 2026, brand, waitlist and website). Keep the RFQ emails as evidence |
+| Main business activity (description) | "Online retailer of packaged functional food (fibre and collagen jelly pouches), made by contract manufacturers" |
+| ANZSIC code (pick the closest in the search box) | **4310 Non-store retailing** (online retail). Alternative: 3609 Other goods wholesaling (accountant to confirm) |
+| Business start date | `[company registration date]` |
+| Business address | `[principal place of business, Melbourne VIC]` `[PERSONAL]` |
+| Postal address | Same, or the accountant's |
+| Contact | goodaysportsjelly@gmail.com; phone `[____]` |
+| Associates | Directors Justin and Kevin (prefilled) `[PERSONAL details on the form only]` |
+| Apply for a company TFN? | **Yes** |
+| Register for GST? | **Yes, now** (voluntary below A$75k). You claim back GST on startup costs and the 10% import GST on each shipment; in return you charge GST and lodge a BAS. Accountant to confirm the jelly is taxable (finance.md assumes yes) |
+| GST start date | Same as the business start date |
+| GST accounting basis | Cash (small business) |
+| BAS period | Quarterly (consider monthly before the first import, to get import GST back faster) |
+| PAYG withholding | No (no employees yet; register before paying any wages) |
+| Fuel tax credits, wine tax, luxury car tax, FBT | No |
 
-## 4. Business name (only if trading as "Gooday" under a different company name)
-Where: [ASIC business names](https://asic.gov.au/for-business/registering-a-business-name/). Fee EST A$45 (1 yr) / A$105 (3 yr). Check the current fee on the ASIC page.
-| Field | Suggested answer |
+## 4. Business name "Gooday"
+| Field | Answer |
 |---|---|
-| Business name | "Gooday" (check availability first). **Wait until the name decision** (open in decisions.md) and the TM Headstart result |
-| Holder | The company (ACN/ABN `[____]`) |
-| Period | 1 year at first (in case of a rebrand) |
-| Principal place of business | `[as above]` `[PERSONAL]` |
-| Address for service | `[as above]` |
-| Email for notices | Company email |
-| Note | A business name gives **no trade mark rights**. File the trade mark separately |
+| Name | Gooday (check availability; **only once the name is confirmed**, open in decisions.md) |
+| Holder | The company (ACN/ABN) |
+| Period | 1 year (A$47) while a rebrand is possible |
+| Principal place of business / address for service | As above `[PERSONAL]` |
+| Email for notices | goodaysportsjelly@gmail.com |
+| Note | Gives **no** trade mark rights; file TM Headstart separately ([brand.md](../../brain/brand.md)). It does help .com.au domain eligibility and Meta Business verification |
 
-## 5. Bank account (in person or online with the bank)
-Bring the ACN/ABN, the certificate of registration, the constitution, and both directors' ID. **Never record account numbers or passwords in the brain.**
-
-## Alternative: sole trader to start (Option B)
-- Only **one** person can be a sole trader. With two founders sharing profits, the law likely treats it as a **partnership** (it needs its own ABN and a partnership tax return, and each partner is personally liable). An accountant must advise.
-- ABN application: entity type "Individual / sole trader"; a business name is needed for "Gooday"; GST as above.
-- Downsides for Gooday: personal liability for product claims, harder to split equity or vest shares with Kevin, and you must move everything to a company later (CGT and transfer of IP, domain, trade mark, contracts).
+## 5. Bank account
+Bring the ACN, ABN, certificate of registration, constitution, and both directors' ID. **Never record account numbers or passwords in the brain.**

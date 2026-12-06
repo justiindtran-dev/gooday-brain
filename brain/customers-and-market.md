@@ -26,7 +26,9 @@ Worth pursuing as a focused online launch. Window to be first in Australia is pr
 - **Swisse, Metamucil:** 6 g fibre gummies in Woolworths.
   - (29 Nov 2026) Price anchor: Swisse Ultiboost Fibre Boost Gummies (6 g fibre) A$37.99/30 = **A$1.27 a serve** at Chemist Warehouse (RRP A$49.50 = A$1.65) vs Gooday A$2.11 EST. Costco AU sells Nourish Probiotic + Vit C **jelly sachets** 30 x 20 g (squeeze-jelly format already in AU, not fibre). See ../daily-bots/reports/2026-11-30-competitor-pricing.md
 - **Collagen jellies:** Swisse Bella sticks, ATP NOWAY, Muscle Nation.
+- **Hello Jello** (AU, Coles from 5 Oct 2026): make-at-home jelly crystals, 22 g sachet = 4 serves, A$3 (= A$0.75 a serve), <1 g sugar, 3.7 g protein a serve, thaumatin sweetener; raspberry, pineapple, strawberry, lime. Snack-aisle jelly, not ready-to-eat and not a supplement: weak direct competitor, but it sets a low price anchor for "better-for-you jelly" in supermarkets. https://www.foodanddrinkbusiness.com.au/new-in-store/aussie-mums-launch-better-for-you-jelly-into-coles (6 Dec 2026)
 - **Powders:** AG1, Grüns, Bloom, Nutra Organics, GRNS, IM8.
+  - (6 Dec 2026) AG1 AU price seen: A$149 single subscription (= **A$4.97 a serve**, 30 serves); A$187 also shown, probably one-time (= A$6.23, not confirmed). Offer: free welcome kit + 10 travel packs; no 50% Black Friday deal seen on the AU page. https://drinkag1.com/en-au/campaign/shopping-single-pouch
 - **Funday** (see Notion "Funday sales").
 - **Sand-M / HandyHerb Jelly Me** (Thailand): 30 g fibre jelly stick, ฿20 at Watsons. Konjac gel.
 - **Haleon / Benefiber** (24 Nov 2026): partnering with Pfizer China on weight management; Benefiber Prebiotic Fiber is pitched as a companion product (China). Shows big brands framing fibre as a GLP-1-era companion. https://www.nutraingredients.com/Article/2026/11/23/glp-1-and-beyond-pfizer-china-haleon-partner-in-weight-management-solutions/

@@ -2,6 +2,9 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 6 Dec 2026 | Competitor & pricing bot | customers-and-market.md | Added Hello Jello (Coles jelly crystals, A$0.75/serve) and AG1 AU price (A$149 sub = A$4.97/serve). Swisse anchor unchanged. TGA Living Healthy gummies recall is Aug 2025, not new. Report: daily-bots/reports/2026-12-07-competitor-pricing.md
+- 6 Dec 2026 | Legal & admin bot | decisions.md, legal.md | Justin chose Pty Ltd with Kevin (decision card); moved from Open to Decided; next step director IDs.
+- 6 Dec 2026 | Legal & admin bot | legal.md, decisions.md, ../daily-bots/legal/registration-answer-sheet.md | Justin asked to set up the ABN: answer sheet v2 (structure comparison, Pty Ltd recommended, one-sitting Business Registration Service steps for company + ABN + TFN + GST + business name, fees from 1 Jul 2026: company A$636, review A$342, business name A$47/108). Nothing lodged; Justin lodges with myID.
 - 6 Dec 2026 | Chief of staff bot | weekly/2026-12-06.md (new) | CEO weekly 30 Nov to 6 Dec: JoyGlo first to pass the gel rule in writing; supplier drafts unsent and 7-supplier close-out overdue; 11-design backlog pauses sprints; no ad test, A$0 spend; magnesium sleep, peach fibre and energy jelly compliance flags; 30 Nov to 2 Dec outage; top 3 for 7 to 13 Dec.
 - 5 Dec 2026 | Nutritionist bot | formulation.md, claims.md, customers-and-market.md, decisions.md | Energy jelly assessed: sports-food route only (Std 2.9.4, caffeine ≤200 mg/day since P1056, 9 Jun 2026); 3 draft formulas; supplier fit; ad claims for the waitlist test; verdict WAIT (test in ads first); new Open decision. Report: daily-bots/reports/2026-12-05-nutritionist-energy-jelly.md
 - 5 Dec 2026, Inbox bot: suppliers.md, JoyGlo outreach row: Gmail reply draft (draft C wording, PASS, unsent) created on Eloise's 4 Dec email; Notion task added. No other supplier or consultant mail. Report: daily-bots/reports/2026-12-05-inbox.md
