@@ -68,6 +68,12 @@ Added 22 Nov 2026 by the Compliance bot. Unclear rulings: until answered, treat 
 - Magnesium sleep ads: "supports restful sleep", "helps you unwind", "support relaxation and a better night's sleep", "for relaxation and restful sleep" are health claims. FSANZ Schedule 4 magnesium claims cover things like normal muscle and nerve function and energy production, not sleep or relaxation, so these likely need a high-level/self-substantiated pathway or rewording. Both sleep ads also lack the not-on-sale footer.
 - Peach ad: shows "6 g fibre per pouch" and "Fibre + Greens" on peach; claims.md so far allows fibre figures only on green grape/green apple. Footer present (good).
 
+## Flags on Justin's 6 Dec designs (on Miro, internal only; check before any public use)
+- Peach collagen bag: "Collagen for skin elasticity and hydration" is Red (no collagen health claim in Sch 4).
+- Peach collagen tear-tops: "6g collagen per pouch" matches the recommended formula (formulation.md: 6 g bovine peptides, about 5.4 g protein), but formula approval is still Open in decisions.md (23 Nov row), so the Green line above stays "5 g" until Justin approves it. AI renders need the not-on-sale/concept footer.
+- Green grape fibre bag: "Fibre for gut health and daily balance" is not Green (gut wording Amber at best); "Fibre + Greens" still an open question.
+- Magnesium sleep bag, 3 pouch scenes and 3 ads ("Magnesium, but jelly.", "Goodness after dark.", "Wind down with Gooday."): "for relaxation and restful sleep" and the "Sleep jelly" name are sleep claims outside FSANZ magnesium claims; ads say "Shop now" with nothing on sale and lack the footer.
+
 ## Energy jelly ads (5 Dec 2026, Nutritionist bot; FLAG FOR COMPLIANCE before use)
 - Caffeinated jelly is legal only as a **formulated supplementary sports food** (Std 2.9.4), so ads must frame it for sport (gym, running, cycling) and target 18+. Report: `../daily-bots/reports/2026-12-05-nutritionist-energy-jelly.md` §5.
 - OK (pending Compliance): "Pre-workout jelly", "100 mg caffeine per pouch", "natural caffeine from coffee beans" (if green coffee is used), "under 1 g sugar", plus small print **"Contains caffeine. Not suitable for children under 15 or pregnant or breastfeeding women."** and the not-on-sale footer.
