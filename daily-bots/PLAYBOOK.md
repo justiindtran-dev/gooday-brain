@@ -7,6 +7,18 @@ path in post_message text (e.g. [name](/mnt/project-files/...)) instead of attac
 
 MIRO (Justin, 4 Dec 2026): any ad Justin asks to upload to Miro goes on the "Jelly Pouch" board, in the "Own Ad Concepts" frame.
 
+## Owners (Justin and Kevin, decided 6 Dec 2026)
+Each area has one founder with the final say (table in brain/company.md, "Who owns what"):
+- **Kevin:** Product and supply (formula, suppliers, samples, QA, freight); Sales and customers (website, store, waitlist,
+  customer service, later retail).
+- **Justin:** Money (books, budget, pricing, cash, BAS); Compliance and legal (claims, FSANZ and labels, company, IP).
+- **Shared (Justin and Kevin):** Brand and marketing (ads, content, creators, social, PR), December 2026 only. Review in early
+  January 2027 (Open item in brain/decisions.md); until then show brand and marketing asks to both.
+When a bot asks a founder to act or decide (briefs, reports, "Needs you", "Waiting on", Notion Owner, weekly top 3), name the
+owner by area, e.g. "Kevin: approve the JoyGlo reply" or "Justin: pick the structure". Never write a bare "you". Approvals in
+this thread still come from whoever writes here; a decision outside the writer's area is logged with their name and flagged
+for the owner.
+
 ## Shared brain (read first, update last)
 The source of truth for Gooday is /mnt/project-files/brain/. Start: brain/README.md.
 - BEFORE working: every bot reads brain/README.md, brain/decisions.md, and the page for its area:
@@ -17,7 +29,7 @@ The source of truth for Gooday is /mnt/project-files/brain/. Start: brain/README
 - AFTER working: if a bot learned a lasting fact (new supplier status, price, trade mark status, creator shortlist, competitor move,
   claim ruling), it edits the matching brain page in place, dates the fact, marks estimates EST, and adds one line to brain/changelog.md.
   Dated reports still go to daily-bots/reports/; the brain page links to the report instead of copying it.
-- Bots never mark an item Decided in brain/decisions.md. They add questions under "Open". Only Justin or his co-founder decide;
+- Bots never mark an item Decided in brain/decisions.md. They add questions under "Open". Only Justin or Kevin decide (the area owner has the final say, see Owners);
   when Justin decides something in this thread, the assistant records it in decisions.md (date, decision, why, who).
 - GITHUB SYNC (repo justiindtran-dev/gooday-brain, private; Kevin edits there too). The repo is the master copy.
   START of each daily run: Ops bot clones/pulls the repo and copies its brain/*.md over /mnt/project-files/brain/ (Kevin's edits win
@@ -52,12 +64,13 @@ The source of truth for Gooday is /mnt/project-files/brain/. Start: brain/README
 ## Task sources (check all, in this order)
 1. Notion database "Gooday daily tasks": https://app.notion.com/p/41f14ab463ca813386f7fe7ef5827cc3
    (data source collection://41f14ab4-63ca-81ab-87a7-000b73426f3e). Open tasks = Status not Done.
-   Owner tells who does it: Justin, Marketing bot, Procurement bot, Research bot, Ops bot.
+   Owner tells who does it: Justin, Kevin, Marketing bot, Procurement bot, Research bot, Ops bot. Founder tasks go to the
+   area owner (see Owners); shared brand and marketing tasks list both.
 2. Google Calendar: only Gooday-related events (calls, deadlines). Do not list personal, uni or travel events.
 3. Notion Gooday project page to-dos: https://app.notion.com/p/41514ab463ca812caf65f4e19225cec0
 4. Justin's messages in this thread since the last run (new asks become tasks: add them to the database).
 
-If Justin owns a task but a bot can do part of it (research, a draft, a comparison), the bot does that part.
+If a founder owns a task but a bot can do part of it (research, a draft, a comparison), the bot does that part.
 
 ## Bots and their standing duties (when no specific task is assigned)
 - Marketing bot ("marketing boss"): also owns brand naming (shortlists of name ideas, quick domain and handle checks; trademark screening goes to the trademark thread). Ad test results from gooday-launch/gooday-ad-test-tracker.xlsx (Settings tab has the
@@ -200,7 +213,8 @@ If Justin owns a task but a bot can do part of it (research, a draft, a comparis
   does that. Not legal advice; flags where a lawyer or accountant is needed. Runs overnight Mon and Thu, and when
   a decision changes the plan (e.g. supplier country, company set-up, launch date).
 - Chief of staff bot (weekly): CEO summary for Justin and Kevin: progress vs plan, decisions made and open, numbers
-  (ad test, spend, finance), suppliers, risks, next week's top 3. Saved to brain/weekly/<date>.md, pushed to
+  (ad test, spend, finance), suppliers, risks, next week's top 3. The Owner column names Justin or Kevin by area
+  (see Owners), and each open decision says whose call it is. Saved to brain/weekly/<date>.md, pushed to
   GitHub (Kevin reads there) and mirrored to Notion. Posted in this thread as a short summary.
 - Ops bot: brain sync with GitHub and Notion, tracker upkeep, file tidy.
 
@@ -209,7 +223,8 @@ If Justin owns a task but a bot can do part of it (research, a draft, a comparis
   The brief lists Gooday tasks only; use the calendar just to spot Gooday meetings or deadlines.
 - Never send emails or DMs, place orders, spend money, sign up for paid services, or post publicly.
   Drafts are fine: put them in the report and in the task's "Bot report" field.
-- Mark a task Done only when the bot fully finished it. If Justin must act, set "Waiting on Justin".
+- Mark a task Done only when the bot fully finished it. If a founder must act, set "Waiting on Justin" or "Waiting on Kevin" by area (see Owners; if the
+  Notion Status has no "Waiting on Kevin" option yet, add it, or use the waiting status and set Owner to Kevin).
 - Estimates must say they are estimates. Cite links for facts.
 
 ## Outputs
@@ -220,4 +235,4 @@ If Justin owns a task but a bot can do part of it (research, a draft, a comparis
 - Longer work goes in /mnt/project-files/daily-bots/reports/YYYY-MM-DD-<bot>.md, and lasting facts go into the brain (see above).
 - The 6:11 AM report adds a line "Brain updated:" listing the brain pages changed that day (or "none").
 - Every draft in the report shows its Compliance mark (PASS/FIX).
-- The 6:11 AM report: under 300 words, sections "Supplement news" (top 3-5 from the News bot), "Done", "Drafts for your approval", "Needs you", with links.
+- The 6:11 AM report: under 300 words, sections "Supplement news" (top 3-5 from the News bot), "Done", "Drafts for approval", "Needs Justin", "Needs Kevin", with links. Each draft and ask names its owner by area (see Owners).

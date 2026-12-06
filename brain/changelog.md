@@ -2,6 +2,7 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 6 Dec 2026 | Assistant | decisions.md, company.md, ../daily-bots/PLAYBOOK.md | Founder ownership areas decided (Justin's message): Kevin owns Product and supply, Sales and customers; Justin owns Money, Compliance and legal; Brand and marketing shared for December 2026 only, with an Open item to review in early January 2027. Playbook: bots name the owner (Justin or Kevin) by area instead of "you".
 - 6 Dec 2026 | Competitor & pricing bot | customers-and-market.md | Added Hello Jello (Coles jelly crystals, A$0.75/serve) and AG1 AU price (A$149 sub = A$4.97/serve). Swisse anchor unchanged. TGA Living Healthy gummies recall is Aug 2025, not new. Report: daily-bots/reports/2026-12-07-competitor-pricing.md
 - 6 Dec 2026 | Legal & admin bot | decisions.md, legal.md | Justin chose Pty Ltd with Kevin (decision card); moved from Open to Decided; next step director IDs.
 - 6 Dec 2026 | Legal & admin bot | legal.md, decisions.md, ../daily-bots/legal/registration-answer-sheet.md | Justin asked to set up the ABN: answer sheet v2 (structure comparison, Pty Ltd recommended, one-sitting Business Registration Service steps for company + ABN + TFN + GST + business name, fees from 1 Jul 2026: company A$636, review A$342, business name A$47/108). Nothing lodged; Justin lodges with myID.

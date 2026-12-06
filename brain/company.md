@@ -7,8 +7,21 @@
 - **Stage (22 Nov 2026):** pre-launch. Ad test pack built, no ads results logged yet, no supplier contacted, nothing ordered.
 
 ## People
-- **Justin**, co-founder. Time zone Asia/Ho_Chi_Minh (UTC+7). In Bangkok until 25 Nov 2026.
-- **Kevin**, co-founder (kevincnz754@gmail.com). Role to add.
+- **Justin**, co-founder. Time zone Asia/Ho_Chi_Minh (UTC+7). Back in Melbourne since 26 Nov 2026. Owns Money, and Compliance and legal (see below).
+- **Kevin**, co-founder (kevincnz754@gmail.com). Owns Product and supply, and Sales and customers (see below).
+
+## Who owns what (decided 6 Dec 2026)
+Each area has one owner with the final say. The other founder can help and give input. Decision: [decisions.md](decisions.md).
+
+| Area | Covers | Owner |
+|---|---|---|
+| Product and supply | Formula, suppliers, samples, QA, freight | **Kevin** |
+| Sales and customers | Website, store, waitlist, customer service, later retail | **Kevin** |
+| Money | Books, budget, pricing, cash, BAS | **Justin** |
+| Compliance and legal | Claims, FSANZ and labels, company, IP | **Justin** |
+| Brand and marketing | Ads, content, creators, social, PR | **Shared** (Justin and Kevin), December 2026 only. **Review in early January 2027** (open item in decisions.md) |
+
+Bots name the owner of each task by this table (see daily-bots/PLAYBOOK.md, "Owners").
 
 ## Contacts and accounts
 - **Company email:** goodaysportsjelly@gmail.com (free Gmail, set up 22 Nov 2026). Use for suppliers, agencies, trade mark and creator contact.
