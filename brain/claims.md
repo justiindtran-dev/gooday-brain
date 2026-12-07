@@ -8,7 +8,7 @@ Planning guide, not legal advice. Copied from the Notion [Claims sheet](https://
 | Calories and sugar | "About 25 kcal", "under 2 g sugar", exact numbers once tested | "Low sugar" (5 g or less per 100 g) | "Zero calories", "guilt-free", "burns calories" |
 | Fibre | "6 g fibre per pouch" | "Good source of fibre" (4 g+), "fibre contributes to regular laxation" | "Fixes bloating", "heals your gut", "detox", "cleanse" |
 | Gut | "Made for your daily fibre habit" | "Supports a healthy digestive system" (only if a permitted claim fits) | "Better gut in 7 days", "probiotic" |
-| Collagen | "5 g collagen per pouch" | "Source of protein" (5 g+) | "Glowing skin", "thicker hair", "reduces wrinkles", "repairs joints" |
+| Collagen | "6 g collagen per pouch" (dose decided by Justin 7 Dec 2026; was 5 g) | "Source of protein" (5 g+) | "Glowing skin", "thicker hair", "reduces wrinkles", "repairs joints" |
 | Vitamin C | "Made with Kakadu plum" | "Vitamin C contributes to normal collagen formation" (10%+ RDI per pouch) | "Boosts immunity", "prevents colds" |
 | Recovery | "In your gym bag", "after training" as a moment | | "Faster recovery", "builds muscle", "reduces soreness" |
 | Fullness | "6 g fibre and 25 kcal" as numbers | "Helps you feel full" (needs FSANZ notification and evidence) | "Curbs cravings", "appetite suppressant" |
@@ -70,7 +70,7 @@ Added 22 Nov 2026 by the Compliance bot. Unclear rulings: until answered, treat 
 
 ## Flags on Justin's 6 Dec designs (on Miro, internal only; check before any public use)
 - Peach collagen bag: "Collagen for skin elasticity and hydration" is Red (no collagen health claim in Sch 4).
-- Peach collagen tear-tops: "6g collagen per pouch" matches the recommended formula (formulation.md: 6 g bovine peptides, about 5.4 g protein), but formula approval is still Open in decisions.md (23 Nov row), so the Green line above stays "5 g" until Justin approves it. AI renders need the not-on-sale/concept footer.
+- Peach collagen tear-tops: "6g collagen per pouch" matches the recommended formula (formulation.md: 6 g bovine peptides, about 5.4 g protein), but formula approval is still Open in decisions.md (23 Nov row), so the Green line above stays "5 g" until Justin approves it. **Resolved 7 Dec 2026: Justin approved 6 g; Green line now "6 g collagen per pouch".** AI renders need the not-on-sale/concept footer.
 - Green grape fibre bag: "Fibre for gut health and daily balance" is not Green (gut wording Amber at best); "Fibre + Greens" still an open question.
 - Magnesium sleep bag, 3 pouch scenes and 3 ads ("Magnesium, but jelly.", "Goodness after dark.", "Wind down with Gooday."): "for relaxation and restful sleep" and the "Sleep jelly" name are sleep claims outside FSANZ magnesium claims; ads say "Shop now" with nothing on sale and lack the footer.
 
