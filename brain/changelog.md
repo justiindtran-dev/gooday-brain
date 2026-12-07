@@ -2,6 +2,8 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 7 Dec 2026 | Assistant | decisions.md, claims.md, product.md, formulation.md | Justin decided 6 g collagen per pouch (was 5 g): new Decided row; claims Green line now "6 g collagen per pouch"; product and formulation updated. Collagen source, gel and the fibre formula still open. Creative-system products.json and the peach master pouch still say 5 g.
+
 - 7 Dec 2026 | Nutritionist bot | formulation.md | Monthly benchmark re-check: no AU launch or reformulation; Physician's Choice Fiber Jelly corrected to pouch + Walmart, AG1 gummies (US, Aug 2026) added; new 6 g vs 7 g note (FSANZ: 4 g good, 7 g excellent source) recommends 7 g label (needs Compliance). Report: daily-bots/reports/2026-12-08-nutritionist.md
 - 6 Dec 2026 | Assistant | claims.md | Justin's 19 new pouch/bag/ad images placed on Miro (3 frames below Official Ads: Peach collagen, Magnesium sleep jelly, Green grape fibre) with claims flag stickies; flags logged.
 - 6 Dec 2026 | Assistant | decisions.md, company.md, ../daily-bots/PLAYBOOK.md | Founder ownership areas decided (Justin's message): Kevin owns Product and supply, Sales and customers; Justin owns Money, Compliance and legal; Brand and marketing shared for December 2026 only, with an Open item to review in early January 2027. Playbook: bots name the owner (Justin or Kevin) by area instead of "you".

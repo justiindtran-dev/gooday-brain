@@ -6,7 +6,7 @@ Nutritionist bot, 23 Nov 2026. **This is a proposal. Justin decides** (open item
 
 | Per serve (label value) | **Fibre + greens, green apple** | **Collagen + Kakadu plum, peach** |
 |---|---|---|
-| Hero | **7 g fibre** (design 7.7 g): 4.5 g resistant dextrin + 2.5 g acacia + 1.0 g PHGG + pectin gel | **6 g bovine collagen peptides = about 5.4 g protein** |
+| Hero | **7 g fibre** (design 7.7 g): 4.5 g resistant dextrin + 2.5 g acacia + 1.0 g PHGG + pectin gel | **6 g bovine collagen peptides = about 5.4 g protein** (6 g dose approved by Justin 7 Dec 2026; source still open) |
 | Extras | 1.0 g greens (stick) / 1.5 g (pouch): spinach, kale, broccoli, spirulina. No wheatgrass. | Kakadu plum 0.25 g + acerola 0.15 g, about 45 mg vitamin C at fill. Claim **10 mg (25% RDI)** until stability data exist |
 | Gel | Amidated LM apple pectin + calcium (or gellan) | Gellan (high-acyl + low-acyl). Gelatin is the fallback |
 | Sweetener | Stevia Reb M + monk fruit. **No erythritol, no sucralose** | Same |
