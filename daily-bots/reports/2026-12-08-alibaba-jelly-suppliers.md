@@ -1,0 +1,52 @@
+# Alibaba jelly suppliers: low-MOQ shortlist (8 Dec 2026)
+
+Research only. Nobody was contacted. Data was read from Alibaba.com listings and company profiles on 8 Dec 2026 (delivery set to AU). Prices are what Alibaba shows, in US$, and the unit is usually a **box or pack**, not one pouch. "Verified" means Alibaba's Verified Supplier badge (with the inspection firm named); "Gold" means a Gold Supplier membership. Neither one checks a certificate. Check every certificate number with the body that issued it.
+
+## The main finding
+
+- **Most drinkable jelly pouches on Alibaba use a konjac gel.** Konjac breaks Gooday's gel rule (no konjac, glucomannan or carrageenan) and is linked to the ACCC ban on konjac mini jelly cups. About 70% of the "jelly drink pouch" results in five searches were konjac.
+- **The konjac-free fibre and collagen jellies come mostly from supplement trading houses selling jelly sticks.** Their 100 to 1,000 box MOQs are for their own stock formula with your label on it. A custom 7 g fibre recipe in a spout pouch will cost more and need a higher MOQ.
+- **Their certificates often don't cover jelly.** Greenpie's FSSC 22000 and HACCP cover tablets, powders, capsules and drops. Xi'an International Healthcare's HACCP and ISO 22000 cover solid drinks, tablets, gummies and oral liquids, and its floor space is only 1,060 m². Both probably send jelly to another factory. Ask who makes it and get that factory's certificate.
+- **No listing says it has exported to Australia.** These suppliers keep their main markets hidden. Ask each one. The only Australian buyer reviews found were on a konjac maker (Zhong Kai Xin, excluded below).
+
+## Shortlist: konjac-free, fibre or collagen, low MOQ
+
+| # | Supplier | What fits | MOQ | Price shown | Yrs on Alibaba | Verified / Gold | Certs (as listed) | Notes | Links |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **Guoyitang (Guangzhou) Food Co., Ltd.** | **Pectin fibre fruit jelly in a stand-up squeeze pouch**; also fibre jelly sachets 10 to 30 g | 1,000 pcs | $4.39 to 4.93 | 1 yr (6 yrs exporting) | Verified (SGS), Gold | Listing: GMP, HACCP, ISO, Halal. **Profile shows only Halal and a CE report** | **This is the "Guoyitang" from the 11 Nov Notion list that earlier searches couldn't find.** 8,500 m², 6 lines, 4.9 stars (15 reviews), ≤1h replies. Profile shows US as its location. The fibre sachet lists konjac glucomannan as an option, so get "no konjac" in writing | [Pectin pouch](https://www.alibaba.com/product-detail/Fruit-Jelly-Pouch-Squeeze-Fruit-Puree_1601919018407.html) · [Fibre sachet](https://www.alibaba.com/product-detail/Custom-Dietary-Fiber-Jelly-Sachet-OEM_1602015217289.html) · [Profile](https://healthsupplementfty.en.alibaba.com/company_profile.html) |
+| 2 | **Shaanxi Fairir Biotech Co., Ltd.** | Custom collagen, plant-fibre and creatine jelly sticks; **spout-pouch jelly bag offered** | 1,000 units (some 10,000) | $2.31 (also $1.24 to 1.54 tiers) | 2 yrs | Verified (Intertek), Gold | cGMP, Kosher, HACCP, ISO 22000, Halal | Trading company. Formula, flavour, colour and pack are all customisable | [Listing](https://www.alibaba.com/product-detail/Custom-Jelly-Sticks-Collagen-Jelly-Creatine_1601968137256.html) · [Store](https://fairirbiotech.en.alibaba.com) |
+| 3 | **Shenzhen Greenpie Health Technology Co., Ltd.** | Collagen and fibre jelly stick, 20 g | 500 pcs | $5.54 to 6.16 | 1 yr | Verified (Intertek), Gold | GMP, FSSC 22000, HACCP (**scope excludes jelly**) | Manufacturer and trader, 5,700 m² | [Listing](https://www.alibaba.com/product-detail/Greenpie-Berry-Flavor-Collagen-Fiber-Jelly_1602021087803.html) · [Profile](https://szgreenpie.en.alibaba.com/company_profile.html) |
+| 4 | **Xi'an International Healthcare Factory Co., Ltd.** (Ausreson) | Fibre jelly sticks; collagen and fibre jelly drink | 100 boxes | $1.90 to 3.94 | 6 yrs | Verified (Intertek), Gold | HACCP, ISO 22000, GMP, cGMP, ISO 9001 (**scope excludes jelly**) | Biggest seller here ($2M to 5M online revenue, 389 reviews). Was on the 11 Nov Notion list but never emailed. **The same Ausreson listings also appear under Global Asap, Xi'an Heiner, Xi'an Springland, Vitaspring, Xi'an Eco Biotech and Qingyang Interl, so they look like one group. Contact only one.** | [Fibre stick](https://www.alibaba.com/product-detail/OEM-Natural-Fiber-Jelly-Stick-Sachet_1601815249951.html) · [Collagen fibre drink](https://www.alibaba.com/product-detail/Ausreson-Jelly-Fiber-Collagen-Liquid-Drink_1601363893230.html) · [Profile](https://inter-health.en.alibaba.com/company_profile.html) |
+| 5 | **Shanghai Duolaian Health Management Co., Ltd.** | Collagen jelly drink in a "sucking jelly bag" (fish collagen) | 50 boxes | $3.24 | 6 yrs | Verified (SGS), Gold | Halal (ISO 22000, GMP and FDA mentioned on the page) | Probably a trader. Low trial MOQ | [Listing](https://www.alibaba.com/product-detail/Private-Label-Collagen-Jelly-Drink-Whitening_1601003659138.html) |
+| 6 | **Shandong Hengtai Xinsheng Health Technology Co., Ltd.** | Prebiotic fibre jelly sticks, 25 g | 1,000 pcs | $2.93 to 3.54 | 1 yr | Verified (TÜV Rheinland), Gold | Not listed | Trading company | [Listing](https://www.alibaba.com/product-detail/Prebiotic-Dietary-Fiber-Jelly-Sticks-Strawberry_1602031523046.html) |
+| 7 | **Guangzhou Lvmengkang Pharmaceutical Technology Co., Ltd.** | Fish collagen jelly stick | 500 | $3.47 to 4.13 | 2 yrs | Verified (SGS), Gold | Not listed | Trading company | [Listing](https://www.alibaba.com/product-detail/OEM-Skin-Whitening-Supplement-Delicious-Beauty_1601516047579.html) |
+| 8 | **Zhongke Zhigu Intl Pharmaceutical Biotech (Guangdong)** | "FIBRA" fibre jelly sticks: **psyllium, acacia, PHGG**, 5 g fibre | 1,000 | $3.39 to 3.85 | 2 yrs | **Not verified, not Gold** | Not listed | Closest fibre system to Gooday's acacia approach, but the supplier is the weakest on trust | [Listing](https://www.alibaba.com/product-detail/Private-Label-FIBRA-Yuzu-Peach-Daily_1602028798172.html) |
+| 9 | **Shenzhen Lifegarden Nutrition Co., Ltd.** | Fibre (FOS) jelly sticks, 25 g, named "gelling agent" | **100,000 packs** | **$0.34 to 0.54** | 3 yrs | Verified, Gold | GMP, HACCP, ISO, Halal | Lowest unit price but not a low MOQ. A benchmark for scale | [Listing](https://www.alibaba.com/product-detail/OEM-ODM-Prebiotic-Fiber-Jelly-Sticks_1601983976897.html) |
+| 10 | **Nantong Litai Jianlong Food Co., Ltd.** (= Litafood) | Collagen peptide jelly drink | 500 boxes | $6.16 to 6.93 | 11 yrs | Verified (Intertek), Gold | HACCP, BRC, ISO 22000 (site) | **Already emailed 23 Nov with no reply.** Alibaba chat is a second way to reach them | [Listing](https://www.alibaba.com/product-detail/Private-Label-Korean-Formula-Beauty-Drinkable_1601781110057.html) · [Store](https://minicrush.en.alibaba.com) |
+
+Others in the results that need a look before contact: Guangdong Zhao Ri Health (collagen and fibre "enzyme" jelly drink, MOQ 100, $2.16, 1 yr, Verified SGS, $2K to 5K revenue: [listing](https://www.alibaba.com/product-detail/OEM-Blueberry-Collagen-Enzyme-Jelly-Drink_1601855930000.html)). Anhui Fuhang (collagen gel drink, MOQ 3,000 to 30,000, $0.62 to 0.77, 1 yr: [listing](https://www.alibaba.com/product-detail/Private-Label-Collagen-Liquid-and-Gelly_1601788835753.html)).
+
+## Excluded (gel rule)
+
+- **Konjac pouch makers:** Huizhou Zhong Kai Xin Food (13 yrs, Verified, ships to Australia, MOQ 500 to 3,000 bags, all konjac), Sichuan Sentaiyuan, Fujian Jinjiang Youzan, Fujian Qinqin, Chaozhou Chaoan Tiancai, Shanghai Huanjing, Guangzhou Kanglin'en, FOODWELL (Korea), Vietnam Kang Su Yuan, and the Ausreson konjac jelly drinks.
+- **Carrageenan:** Chaozhou Chaoan Yuesheng Food (kids' spout-pouch jelly, MOQ 20,000, about $0.12, artificial flavours, not verified).
+- Already in outreach: Nam Viet (on Alibaba too), Litafood (row 10), JoyGlo and Bionutricia.
+
+## What to ask each one (before samples)
+
+1. The gel in writing: pectin, gelatin or gellan only, with **no konjac, glucomannan or carrageenan**, and no konjac on the same line.
+2. Who makes the jelly. If it isn't them, get the actual factory's name and its HACCP, ISO 22000 or FSSC certificate **with jelly in scope**.
+3. MOQ for a **custom** recipe (7 g fibre, or 6 g collagen) in a 120 to 150 g spout pouch, not their stock formula.
+4. Have they shipped to Australia or New Zealand, and can they give the importer documents (CoA, manufacturer's declaration, collagen source)?
+5. The collagen source (fish or bovine hide) and a halal or BSE statement.
+
+## Australian import points
+
+Full detail is already in `../../brain/legal.md` (rows "BICON", "Imported Food Inspection Scheme", "Imported food: FSANZ rules", "Label sign-off").
+
+- **Imported Food Inspection Scheme:** every commercial shipment, **samples included**, goes through Agriculture's border checks. Most food is "surveillance" (about 5% random inspection). Beef-derived food is "risk food", but gelatine and collagen from hides and skins are treated differently. Confirm the category with a customs broker.
+- **Biosecurity (BICON) for collagen:** check BICON for the exact product **before any sample ships**. Bovine collagen or gelatine may need an import permit, which takes about 20 working days. Marine (fish) collagen is usually simpler. Ask the supplier for the collagen source and a manufacturer's declaration.
+- **FSANZ labels:** imported food must meet the whole Food Standards Code at the border. That means an English label with name, ingredients and percentages, PEAL allergen format (fish for marine collagen), NIP, date marking, an Australian importer's name and address, and a country-of-origin statement. Chinese "supplement" claims on these products (whitening, slimming, detox) can't be used in Australia. A non-compliant label can be held for relabelling.
+- **Konjac:** konjac jelly cups are permanently banned by the ACCC ([ban](https://www.productsafety.gov.au/business/find-banned-products/mini-jelly-cups-containing-konjac-ban)), and Agriculture checks [mini jelly cups](https://agriculture.gov.au/biosecurity-trade/import/goods/food/type/mini-jelly-cups) at the border. That's one more reason to stay konjac-free.
+
+Sources: Alibaba.com listings and profiles linked above (8 Dec 2026); [Agriculture: imported food](https://www.agriculture.gov.au/biosecurity-trade/import/goods/food); [BICON](https://www.agriculture.gov.au/biosecurity-trade/import/online-services/bicon); [Beef and beef products as risk food](https://www.agriculture.gov.au/biosecurity-trade/import/goods/food/type/beef).
