@@ -74,6 +74,26 @@ Added 22 Nov 2026 by the Compliance bot. Unclear rulings: until answered, treat 
 - Green grape fibre bag: "Fibre for gut health and daily balance" is not Green (gut wording Amber at best); "Fibre + Greens" still an open question.
 - Magnesium sleep bag, 3 pouch scenes and 3 ads ("Magnesium, but jelly.", "Goodness after dark.", "Wind down with Gooday."): "for relaxation and restful sleep" and the "Sleep jelly" name are sleep claims outside FSANZ magnesium claims; ads say "Shop now" with nothing on sale and lack the footer.
 
+## Flags on Justin's 8 Dec box and line-up renders (on Miro, internal only)
+- Grape fibre box side panel "Gut health": not Green (Amber at best).
+- Magnesium box: "Magnesium Sleep Jelly", "Restful sleep" icon, "for relaxation and restful sleep": sleep claims outside FSANZ magnesium claims.
+- Peach collagen box side panel "Supports skin elasticity": Red (no collagen health claim in Sch 4).
+- Line-ups (5 shots): every magnesium pouch carries the sleep name/copy; the mint-background shot also shows "Fibre for gut health".
+- 300 g box (10 x 30 g pouches) is not a decided format; 6 g collagen formula still Open.
+
+## Flags on Justin's 8 Dec stick-pack renders (on Miro, internal only)
+- Both magnesium sticks: "Magnesium Sleep Jelly" and "for relaxation and restful sleep" are sleep claims.
+- Cream-background magnesium stick: "6g magnesium per stick" is far above a safe dose (adult upper level for supplemental magnesium is 350 mg/day; the draft formula is 100 mg); "Dietary Supplement" and "NET WT 0.88 OZ" are US labelling (AU: metric net weight, no "dietary supplement" food category).
+- Stick format not decided; 6 g collagen formula still Open.
+
+## Flags on Justin's 8 Dec stick-pack ads (on Miro, internal only)
+- Peach collagen ads (4): "healthy, radiant skin", "skin elasticity", "joint health", "daily beauty boost"/"on-the-go beauty", "hydration support", "healthy glow", "hair & nail support": all Red (no collagen health claim in Sch 4).
+- Magnesium ad: "Magnesium for better sleep", "supports restful sleep", "promotes relaxation", "eases daily stress", "Sleep Jelly" name: unapproved claims. "6g magnesium per stick" far above the 350 mg/day supplemental UL (draft 100 mg).
+- Fibre ad: "Gut health" not Green; "Daily greens" open question.
+- All 6: "Dietary Supplement" and oz net weights are US labelling; magnesium box "0.88 OZ (250 g)" is internally inconsistent.
+- "No added sugar" and "Low sugar" (Amber) need checking against the formula; Green wording is "under 2 g sugar".
+- Jelly shown squeezing from the stick is not photographed from a real sample (ACCC 128/26); stick format and 6 g collagen not decided.
+
 ## Energy jelly ads (5 Dec 2026, Nutritionist bot; FLAG FOR COMPLIANCE before use)
 - Caffeinated jelly is legal only as a **formulated supplementary sports food** (Std 2.9.4), so ads must frame it for sport (gym, running, cycling) and target 18+. Report: `../daily-bots/reports/2026-12-05-nutritionist-energy-jelly.md` §5.
 - OK (pending Compliance): "Pre-workout jelly", "100 mg caffeine per pouch", "natural caffeine from coffee beans" (if green coffee is used), "under 1 g sugar", plus small print **"Contains caffeine. Not suitable for children under 15 or pregnant or breastfeeding women."** and the not-on-sale footer.

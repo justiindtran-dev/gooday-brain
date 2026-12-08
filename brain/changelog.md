@@ -2,6 +2,9 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 8 Dec 2026 | Assistant | claims.md | Justin's 6 stick-pack ads placed on Miro (frame 'Stick-pack ads (8 Dec designs)', below the boxes frame) with claims and labelling flags; flags logged.
+- 8 Dec 2026 | Assistant | claims.md | Justin's 4 stick-pack renders placed on Miro (frame 'Stick packs (8 Dec designs)', right of the boxes frame) with claims and labelling flags; flags logged.
+- 8 Dec 2026 | Assistant | claims.md | Justin's 8 box and line-up renders placed on Miro (new frame 'Boxes and line-ups (8 Dec designs)' below the 6 Dec frames) with claims flag stickies; flags logged.
 - 7 Dec 2026 | Assistant | decisions.md, claims.md, product.md, formulation.md | Justin decided 6 g collagen per pouch (was 5 g): new Decided row; claims Green line now "6 g collagen per pouch"; product and formulation updated. Collagen source, gel and the fibre formula still open. Creative-system products.json and the peach master pouch still say 5 g.
 
 - 7 Dec 2026 | Nutritionist bot | formulation.md | Monthly benchmark re-check: no AU launch or reformulation; Physician's Choice Fiber Jelly corrected to pouch + Walmart, AG1 gummies (US, Aug 2026) added; new 6 g vs 7 g note (FSANZ: 4 g good, 7 g excellent source) recommends 7 g label (needs Compliance). Report: daily-bots/reports/2026-12-08-nutritionist.md
