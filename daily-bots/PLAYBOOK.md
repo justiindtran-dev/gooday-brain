@@ -53,6 +53,7 @@ The source of truth for Gooday is /mnt/project-files/brain/. Start: brain/README
   REFERENCE for each (see Marketing bot). Files go to static-ads/daily/<date>/run-<HHMM>/.
   TEMPORARY (Justin, 28 Nov, saving usage credits): 10:37 AM run only until Wed 2 Dec; 2:37 PM and 6:37 PM come back
   6:00 AM Wed 2 Dec. If 9+ designs are still unreviewed, skip the run and say so in the brief.
+  SPRINTS PAUSED (9 Dec 2026, Justin's decision card): the 10:37/2:37/6:37 sprint scheduled task is disabled until Justin reviews the 11 bot designs or says go; then re-enable it.
   BACKLOG RULE (kept after 2 Dec, to save credits): any design run (4:58 AM or sprint) skips when 9+ designs are
   still unreviewed by Justin, and the brief says so in one line. Runs resume as soon as he reviews or asks.
   OUTAGE 30 Nov 10:37 AM to 2 Dec 12:05 AM: this session was down; missed runs were not replayed (see

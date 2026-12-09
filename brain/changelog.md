@@ -2,6 +2,7 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 9 Dec 2026 | Assistant | decisions.md, ../daily-bots/PLAYBOOK.md | Justin chose to pause the 3-a-day ad sprints until he reviews the 11 bot designs; sprint scheduled task disabled.
 - 8 Dec 2026 | Assistant | claims.md | Justin's 6 stick-pack ads placed on Miro (frame 'Stick-pack ads (8 Dec designs)', below the boxes frame) with claims and labelling flags; flags logged.
 - 8 Dec 2026 | Assistant | claims.md | Justin's 4 stick-pack renders placed on Miro (frame 'Stick packs (8 Dec designs)', right of the boxes frame) with claims and labelling flags; flags logged.
 - 8 Dec 2026 | Assistant | claims.md | Justin's 8 box and line-up renders placed on Miro (new frame 'Boxes and line-ups (8 Dec designs)' below the 6 Dec frames) with claims flag stickies; flags logged.
