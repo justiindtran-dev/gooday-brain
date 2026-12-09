@@ -94,6 +94,15 @@ Added 22 Nov 2026 by the Compliance bot. Unclear rulings: until answered, treat 
 - "No added sugar" and "Low sugar" (Amber) need checking against the formula; Green wording is "under 2 g sugar".
 - Jelly shown squeezing from the stick is not photographed from a real sample (ACCC 128/26); stick format and 6 g collagen not decided.
 
+## Flags on Justin's 9 Dec bundle and holiday ads (on Miro, internal only)
+- Cart bundle ad: "4.8/5 (10k+ reviews)", the customer quote and "bestsellers" are invented social proof (Red); nothing is on sale yet.
+- Magnesium stick in 4 ads: "6g magnesium per stick" far above the 350 mg/day supplemental UL (draft 100 mg); "Magnesium Sleep Jelly" and "for relaxation and restful sleep" are sleep claims. 25% off and holiday ads also show "Dietary Supplement" and "NET WT 0.88 OZ" (US labelling).
+- Laptop bundle ad: "Daily support for fibre, beauty & restful sleep": beauty is Red for collagen, sleep unapproved.
+- Green grape ad: "Gut routine, made easy" is gut wording, not on the Green list. "Fibre + greens" still an open consultant question; 6 g fibre matches the Green line (7 g recipe not approved).
+- Prices conflict: $24.99 (was $29.97) vs $89.90 (was $164.85, save 45%) vs "up to 25% off"; none match the A$59 per 28 plan. "Was" prices need a genuine prior price. No price in ads until real packs are photographed (rule above).
+- Offers not decided: free tote, 30-day money-back guarantee, "fast, reliable delivery", 30-stick boxes. Stick format open; renders need the not-on-sale footer.
+- Added later 9 Dec (3 more ads): "Your lunch shouldn't leave you feel bloated" implies Gooday prevents bloating ("Fixes bloating" is Red) and has a grammar error ("feeling bloated"). "Fibre, collagen and sleep support" / "Fibre • Collagen • Sleep" are unapproved sleep wording; same magnesium stick (6 g, Sleep Jelly, US label). "Use code GOODAY" has no matching Shopify discount (checked 9 Dec); "Limited-time offer", "Bundle savings available now" and "Stock up now while supplies last" are false urgency/scarcity with nothing on sale.
+
 ## Energy jelly ads (5 Dec 2026, Nutritionist bot; FLAG FOR COMPLIANCE before use)
 - Caffeinated jelly is legal only as a **formulated supplementary sports food** (Std 2.9.4), so ads must frame it for sport (gym, running, cycling) and target 18+. Report: `../daily-bots/reports/2026-12-05-nutritionist-energy-jelly.md` §5.
 - OK (pending Compliance): "Pre-workout jelly", "100 mg caffeine per pouch", "natural caffeine from coffee beans" (if green coffee is used), "under 1 g sugar", plus small print **"Contains caffeine. Not suitable for children under 15 or pregnant or breastfeeding women."** and the not-on-sale footer.
