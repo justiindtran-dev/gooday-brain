@@ -201,6 +201,7 @@ Verify every figure against the packs arriving 26 Nov. Detail and sources: `../d
 - Tasting protocol for the 26 Nov samples (8 to 10 tasters, blind, 1 to 9 hedonic + JAR + texture + bench tests): see the 25 Nov report.
 
 ## Magnesium SKU (idea, 3 Dec 2026; Nutritionist bot; proposal, Justin decides)
+- **Dropped 10 Dec 2026: Justin decided no magnesium for the purple jelly** (decisions.md). Kept below for reference only.
 - **Status:** idea only (Justin 3 Dec; grape "Magnesium sleep jelly" ads on Miro). Full report: `../daily-bots/reports/2026-12-04-nutritionist-magnesium.md`.
 - **Pathway:** magnesium **can't be added to a general-food jelly** (Std 1.3.2 / Sch 17). Routes: **sports food** (Std 2.9.4: Mg citrate allowed, glycine ≤1,500 mg/day; sports positioning + mandatory statements; no sleep claim) or **TGA listed medicine** (TGA-GMP factory, sponsor, ad code; sleep wording only as *traditional* herbal claims). Melatonin: S4/S3, out.
 - **Draft formula (EST):** 100 mg elemental Mg as trimagnesium citrate (0.66 g; 31% RDI, under the 350 mg supplemental UL) + optional glycine 1.5 g, grape + tart cherry concentrate, optional chamomile/lemon balm, **high-acyl gellan + xanthan, no calcium** (Mg²⁺ over-sets LA gellan/LM pectin), citric/tartaric + sodium citrate pH 3.5, Reb M + monk fruit. ~11 kcal stick / ~16 kcal pouch. Ingredients **A$0.06 stick / A$0.09 pouch**.
