@@ -1,10 +1,21 @@
 # Answer sheet: set up Gooday's ABN (Pty Ltd + ABN + TFN + GST + business name)
 
-**PREPARATION ONLY. NOT TAX OR LEGAL ADVICE.** Legal & admin bot. v1 23 Nov 2026; **v2 6 Dec 2026** (Justin asked the bot to "set up our ABN"). Suggested answers for every field, so Justin can fill the forms in one sitting. **Bots never file anything:** the ABN can only be lodged by a person signing in with their own myID (Digital ID). Personal details (TFNs, dates of birth, home addresses, ID numbers, director IDs) are left as `[PERSONAL: fill in on the form only]`. **Never type them into this file or the brain.**
+**PREPARATION ONLY. NOT TAX OR LEGAL ADVICE.** Legal & admin bot. v1 23 Nov 2026; v2 6 Dec 2026; **checked 10 Dec 2026** (still right: fees, steps and links unchanged; structure now decided) (Justin asked the bot to "set up our ABN"). Suggested answers for every field, so Justin can fill the forms in one sitting. **Bots never file anything:** the ABN can only be lodged by a person signing in with their own myID (Digital ID). Personal details (TFNs, dates of birth, home addresses, ID numbers, director IDs) are left as `[PERSONAL: fill in on the form only]`. **Never type them into this file or the brain.**
 
 Fees checked 6 Dec 2026 ([business.gov.au, changes from 1 Jul 2026](https://business.gov.au/news/changes-for-businesses-from-1-july-2026)): company registration **A$636**, Pty Ltd annual review **A$342/yr**, business name **A$47 (1 yr) / A$108 (3 yr)**. ABN, TFN, GST and director IDs are **free**.
 
-## Which structure (decide before you start)
+## Next 3 steps (10 Dec 2026)
+Structure **decided 6 Dec: Pty Ltd, Justin + Kevin (option A)**. Nothing lodged yet.
+
+| # | Step | Owner | Status |
+|---|---|---|---|
+| 1 | Get a director ID at [ABRS](https://www.abrs.gov.au/director-identification-number) with myID (Standard), free, ~10 min. Tell Justin "done" (keep the number in a password manager, never in email to bots or the brain) | **Kevin** | Asked by Justin 7 Dec; pending |
+| 2 | Get his own director ID (same link), and check the company name on [ASIC Connect](https://connectonline.asic.gov.au/) (neutral name recommended, section 2, as Gooday is still a working name) | **Justin** | Unknown |
+| 3 | Send Justin written consent (a short email is fine) to be a director and shareholder, with the agreed split (term sheet). Then Justin lodges at the Business Registration Service (step 4 below; A$636, a founder pays, never a bot) | **Kevin** (consent), then **Justin** (lodge) | Not started |
+
+Note: the Shopify store is public. Do **not** connect Shopify Payments or show an ABN until the company exists (see `brain/legal.md`, Update 10 Dec 2026).
+
+## Which structure (decided 6 Dec 2026: A, Pty Ltd)
 
 | | A) Pty Ltd, Justin + Kevin (**recommended**) | B) Sole trader (Justin only) | C) Partnership (Justin + Kevin) |
 |---|---|---|---|
@@ -69,7 +80,7 @@ Sign in at [ABR: apply for an ABN](https://www.abr.gov.au/business-super-funds-c
 | Entity type | Australian private company |
 | ACN | `[from section 2; filled in automatically in BRS]` |
 | Carrying on an enterprise? | **Yes**: preparing to launch a packaged food product (supplier RFQs since 23 Nov 2026, brand, waitlist and website). Keep the RFQ emails as evidence |
-| Main business activity (description) | "Online retailer of packaged functional food (fibre and collagen jelly pouches), made by contract manufacturers" |
+| Main business activity (description) | "Online retailer of packaged functional food (fibre and collagen jelly pouches), made by contract manufacturers" (still right after the 10 Dec no-magnesium decision: all SKUs are general foods) |
 | ANZSIC code (pick the closest in the search box) | **4310 Non-store retailing** (online retail). Alternative: 3609 Other goods wholesaling (accountant to confirm) |
 | Business start date | `[company registration date]` |
 | Business address | `[principal place of business, Melbourne VIC]` `[PERSONAL]` |

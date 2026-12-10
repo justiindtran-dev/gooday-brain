@@ -2,6 +2,8 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 10 Dec 2026 | Legal & admin bot | legal.md, daily-bots/legal/registration-answer-sheet.md | Magnesium sports-food/TGA route dropped (no magnesium); public Shopify store logged as an open ACL risk (s36 payment, s18/s29 claims) with a fix list for Kevin; Vic Class 4 notification timing added (before first sale); director ID status (Kevin pending) and next 3 registration steps with owners. Report: daily-bots/reports/2026-12-11-legal.md.
+- 10 Dec 2026 | Assistant | decisions.md, formulation.md | Justin decided no magnesium for the purple (grape) jelly; magnesium sleep idea closed; new Open item for the replacement active (vitamin C, electrolytes, evening, or third collagen/fibre flavour).
 - 9 Dec 2026 | Assistant | claims.md | Justin's 8 bundle and holiday stick-pack ads (5, then 3 more) placed on Miro (frame 'Bundle and holiday ads (9 Dec designs)', below the stick-pack ads frame) with claims, price and labelling flags; flags logged.
 - 9 Dec 2026 | Assistant | decisions.md, ../daily-bots/PLAYBOOK.md | Justin chose to pause the 3-a-day ad sprints until he reviews the 11 bot designs; sprint scheduled task disabled.
 - 8 Dec 2026 | Assistant | claims.md | Justin's 6 stick-pack ads placed on Miro (frame 'Stick-pack ads (8 Dec designs)', below the boxes frame) with claims and labelling flags; flags logged.
