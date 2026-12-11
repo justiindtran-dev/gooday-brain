@@ -2,6 +2,8 @@
 
 Finance bot, 23 Nov 2026 (status checked 29 Nov 2026). **First indicative price: Bionutricia (MY), 25 Nov** (section 12); no firm quote yet. **JoyGlo (CN), 27 Nov: MOQ ~8,500 pouches/flavour, pouch and freight costs, no jelly price yet** (section 13). Tombow (JP) gave MOQ and terms on 24 Nov, no price (see [suppliers.md](suppliers.md)). Nearly every cost here is still **EST**. Facts with a source are linked. Assumptions: FX A$1 = US$0.65 = ฿23.5 (EST); CNY 1 ≈ A$0.21 (EST). "Unit" means one serve (one stick or one pouch). "Pack" means one bag of 28 (or 14). Mid-points are used where a range exists. Worked model: `../daily-bots/reports/2026-11-23-finance.md`.
 
+**Update 12 Dec 2026 (founder decisions, see [decisions.md](decisions.md)):** format is the **25 g stick**; **14 per pack** is the core offer with a 28-pack also offered; **free shipping on all orders**; free waitlist, no paid pre-orders or deposits for now. Shipping costs in section 2 are updated; the section 3 contribution figures still use the old A$10 / A$7.50 shipping, so take about A$5 off every 28-pack figure and about A$3.50 off every 14-pack figure (EST). Pouch columns are kept for reference only.
+
 ## What this page says
 1. **The 20 to 30 g stick is the money format.** The 28-pack weighs about 1 kg as sticks and about 3.8 kg as 120 g pouches. The pouch costs more to make and far more to post, and it never beats the stick.
 2. **Best case: a Sand-M stick at A$59 for 28.** It lands at about A$0.36 a stick (EST), has an 80% gross margin and makes about A$27.70 contribution per order before ads (EST). Taiwan sticks make about A$19.60 (EST). NHP sticks make about A$10.30 (EST). The Taiwan pouch makes about A$2.50 (EST). The NHP pouch loses money at A$59.
@@ -31,7 +33,7 @@ Basis: the Sand-M figure is ฿5 to 9 ex-works ([procurement report](../daily-bo
 |---|---|---|
 | Outer bag/box | 0.80 | 1.20 |
 | 3PL pick and pack (A$2 to 5, [Eightx 3PL index](https://eightx.co/blog/australia-3pl-cost-index)) + mailer | 3.00 + 0.60 | 3.00 + 0.60 |
-| Shipping, free to customer (28-pack about 1 kg vs 3.8 kg; 14-pack) | 10.00 (7.50) | 15.00 (10.00) |
+| Shipping, free to customer on all orders (decided 12 Dec 2026). Australia Post EST (12 Dec 2026): 14 sticks about 0.5 kg ≈ A$11; 28 sticks ≈ A$15. Pouch packs would have been A$18 to 22 | 15.00 (14-pack 11.00) | 18.00 to 22.00 |
 | Shopify Payments, Basic: 1.75% + 30¢ domestic, 2.9% Amex, 3.5% intl ([Aspire](https://aspireapp.com/en-au/blog/shopify-fees-australia)); blended EST 2% + 30¢ | 1.48 at A$59 | 1.48 |
 | Shopify Basic plan A$56/mo (A$42 annual) ([Aspire](https://aspireapp.com/en-au/blog/shopify-fees-australia)) | fixed cost | fixed cost |
 

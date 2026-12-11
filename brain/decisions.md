@@ -6,6 +6,10 @@ Founders decide. Bots may add items under "Open" but never mark one decided. New
 
 | Date | Decision | Why | Who |
 |---|---|---|---|
+| 12 Dec 2026 | **Format: 25 g jelly sticks, not 120 g pouches.** Closes the 22 Nov format question. Pouch art and ads stay as concept work until stick packs are designed | Sticks are cheaper to make and far cheaper to post (finance.md sections 1 to 3) | Justin (terms thread) |
+| 12 Dec 2026 | **Pack size: 14 sticks per pack is the core offer; a 28-pack is also offered.** Closes the 21 Nov "bag of 14 or 28" question | Two-week trial size with a bigger option | Justin (terms thread) |
+| 12 Dec 2026 | **Free shipping on all orders** (Australia Post). Cost to us EST: 14 sticks (~0.5 kg) ≈ A$11, 28 sticks ≈ A$15 (finance.md section 2) | Simple offer; sticks keep postage low (pouches would have been A$18 to 22) | Justin (terms thread) |
+| 12 Dec 2026 | **Launch with a free waitlist that shows the price and pack choice; no paid pre-orders or deposits for now.** The deposit clause stays in the terms of sale, marked "not used at launch" | Avoids taking money before a factory date is confirmed (ACL s36 risk, legal.md Phase 2) | Justin (terms thread) |
 | 10 Dec 2026 | **No magnesium in the purple (grape) jelly.** The purple pouch stays in the range but needs a new active; the "Magnesium Sleep Jelly" name, sleep copy and magnesium pack art are retired. Replacement active still open (see Open, 10 Dec) | Founder call. Added magnesium is not allowed in a general-food jelly (Std 1.3.2), and the only legal routes (sports food or TGA listing) still allow no sleep claim | Justin (thread message) |
 | 9 Dec | Pause the 3-a-day ad sprints until Justin reviews the 11 bot designs | Every sprint since 4 Dec skipped on the backlog rule; saves credits | Justin (decision card) |
 | 7 Dec 2026 | Collagen pouch dose: **6 g collagen per pouch** (was 5 g). Matches the recommended formula in formulation.md (6 g bovine peptides, about 5.4 g protein EST). Collagen source, gel and the fibre formula stay open (23 Nov Open row) | Founder call; 6 g is the Nutritionist bot's recommended dose | Justin (project chat) |
@@ -45,13 +49,13 @@ Founders decide. Bots may add items under "Open" but never mark one decided. New
 | 23 Nov | Approve recommended formula (fibre and collagen SKUs) | Good / better (recommended) / best per SKU in formulation.md | Before RFQs and samples | Fibre: 7 g (RD + acacia + PHGG), pectin gel. Collagen: 6 g bovine peptides + Kakadu/acerola, gellan gel. **Collagen dose decided 7 Dec: 6 g (see Decided); source and gel still open.** Proposal by Nutritionist bot; claims need Compliance and consultant |
 | 22 Nov | How the co-founder gets edit access to the brain | Private GitHub repo; Google Drive/Dropbox folder; Notion only | Now | See README |
 | 22 Nov | Keep Gooday or switch name | Gooday + TM Headstart; Righto; Bewdy/Dayzee | Before buying domain or printing | `../brand/` |
-| 22 Nov | Format: 120 g spout pouch or 15 to 30 g stick | | Before RFQs | Stick is cheaper (EST) |
+| 22 Nov | ~~Format: 120 g spout pouch or 15 to 30 g stick~~ | | | **Decided 12 Dec 2026: 25 g sticks (see Decided)** |
 | 22 Nov | Collagen source and halal | Bovine, marine (fish allergen) | Before RFQs | |
 | 22 Nov | First batch: low-MOQ pilot or commit to one Taiwanese factory | Litafood / NHP vs Wel-Bloom / TCI | After ad test | |
 | 22 Nov | Which suppliers get RFQs | 12 emailed 23 Nov; 7 form-only remain (Wel-Bloom, TCI, Cosmax, ...) | Now | Justin pastes form drafts (5-step guide in ../daily-bots/reports/2026-11-24-procurement.md) |
 | 22 Nov | Visit Sand-M in Bang Yai before 25 Nov? | Phone 24 Nov AM to book a short meeting 25 Nov; or drop and follow up by email 27 Nov | 25 Nov | Low cost to ask. RFQ emailed 23 Nov, no reply as of 24 Nov; call script in ../daily-bots/reports/2026-11-24-procurement.md (Procurement bot, 24 Nov) |
 | 21 Nov | Peach on both lines or collagen only; grape teal or purple | | Before print | Design critique |
-| 21 Nov | Bag of 14 or 28 | | Before print | |
+| 21 Nov | ~~Bag of 14 or 28~~ | | | **Decided 12 Dec 2026: 14 per pack, 28-pack also offered (see Decided)** |
 
 ## 26-27 Nov 2026
 - 26 Nov, 10:31 PM: Justin asked for a manual ad sprint run (run-2231). Who: Justin.
