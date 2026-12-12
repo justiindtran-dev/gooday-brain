@@ -1,6 +1,6 @@
 # Product
 
-One squeeze jelly pouch a day. Sold as a **general food** in Australia (not a TGA medicine, not a sports food). Targets for factories to quote against, not lab results.
+One squeeze jelly stick a day (25 g stick, decided 12 Dec 2026; earlier work says pouch). Sold as a **general food** in Australia (not a TGA medicine, not a sports food). Targets for factories to quote against, not lab results.
 
 ## The two lines (as of 22 Nov 2026)
 
@@ -12,9 +12,10 @@ One squeeze jelly pouch a day. Sold as a **general food** in Australia (not a TG
 | Energy | ~25 kcal | ~35 kcal |
 | Sugar | Under 2 g; stevia or monk fruit + erythritol | Same |
 | Gel | Pectin or gellan (vegan) | Gelatin or pectin |
-| Pouch | 120 g spout pouch (100 to 150 g OK) | Same |
+| Format | **25 g jelly stick** (decided 12 Dec 2026; was 120 g pouch) | Same |
+| Pack | **14 sticks** core offer, 28-pack also offered (decided 12 Dec 2026); free shipping | Same |
 | Shelf life ask | 12 months, no fridge | Same |
-| Retail idea | A$59 for 28 (A$1.80 to 2.30 a pouch), subscribe and save | Same |
+| Retail idea | A$59 for 28 (A$1.80 to 2.30 a serve; price not yet set for the 14-pack), subscribe and save | Same |
 
 Source: Notion [Product spec](https://app.notion.com/p/41514ab463ca814c8105ecc08b6c002c), updated with flavours from the final pouch designs.
 
@@ -25,10 +26,10 @@ Source: Notion [Product spec](https://app.notion.com/p/41514ab463ca814c8105ecc08
 - Marine collagen means a **fish allergen** declaration.
 
 ## Open product questions
-- Format: 120 g spout pouch, or a 15 to 30 g tear-and-squeeze stick (cheaper, what Physician's Choice and Sand-M use). See [decisions.md](decisions.md).
+- ~~Format~~: decided 12 Dec 2026, 25 g stick. See [decisions.md](decisions.md).
 - Collagen source (bovine or marine), and halal or not.
 - Peach on both lines, or peach for collagen only (design critique suggests the latter).
-- Bag size: 14 or 28 pouches.
+- ~~Bag size~~: decided 12 Dec 2026, 14 sticks (28-pack also offered).
 
 ## Evidence and safety
 - Full ingredient review: `../daily-bots/reports/2026-11-22-nutritionist.md`. Short version: fibre evidence is solid; collagen skin evidence is contested and 5 g is at the low end; no collagen health claim exists in Australia.

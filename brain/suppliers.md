@@ -1,5 +1,31 @@
 # Suppliers
 
+> **12 Dec 2026 (Procurement bot): FORMAT CHANGED to 25 g jelly sticks, 14 per pack (28-pack also offered)** ([decisions.md](decisions.md)). **Every open quote request and draft (JoyGlo draft C, Bionutricia round 2, Nam Viet D2, Orihiro konjac-free, Tombow decline B, close-out A to the 7 silent, Kolmar BNH form, form-only RFQs) still assumes 100 to 150 g pouches and must be re-worded for the 25 g stick before sending.** Per-stick targets: 7 g fibre (fallback 4.5 g) + 1.0 g greens; 6 g collagen ([formulation.md](formulation.md) "25 g stick (12 Dec)"). New JoyGlo draft and one-line notes: `../daily-bots/reports/2026-12-13-stick-update.md`.
+
+## Stick capability (12 Dec 2026)
+| Supplier | Makes jelly sticks? | Note |
+|---|---|---|
+| JoyGlo (CN) | Yes (known) | Only supplier with konjac-free + no-carrageenan in writing. Best fit |
+| Orihiro (JP) | Yes (known) | Range mostly konjac; non-konjac unconfirmed |
+| Tombow (JP) | Yes (known): 25 g line, MOQ ~37k | Fails gel rule (carrageenan, shared konjac line, artificial flavours) |
+| Bionutricia (MY) | Yes: sachets ≤30 g, MOQ 30k (first run 15k) | Konjac default: needs pectin/gellan answer |
+| Nam Viet (VN) | Yes: 25 to 30 g collagen jelly stick (27 Nov) | Gel unknown; fibre version not asked |
+| TCI (TW) | Yes: "Jellie" 25 g stick platform | Form only; MOQ 200k |
+| Wel-Bloom (TW) | Yes: FRESH-Jelly sticks/sachets | Form only |
+| Litafood (CN) | Yes: collagen jelly stick packs, pectin named | Silent |
+| Victory Foods (CN) | Yes: functional jelly sticks | Silent; also sells konjac |
+| Guangzhou Green Health (CN) | Yes: collagen jelly sticks | Form only |
+| SDFOOD (KR) | Yes: jelly sticks, pectin or gelatin | Silent |
+| COSMAX NBT (KR) | Yes: 25 to 30 g sticks (May 2026) | Form only; exact format match |
+| Naturetech (KR) | Yes: marine collagen jelly stick | Form only |
+| Kolmar BNH (KR) | Yes: Boots fibre/collagen jelly sticks | Form not sent |
+| Thoyyib (MY) | Yes: ready-to-eat jelly sticks (halal) | Silent |
+| Sand-M (TH) | Yes: own 30 g sticks; OEM unconfirmed | Konjac house gel |
+| Sunsho (VN) | Coordinator; publishes a 10 to 20 g stick guide | Not a factory (EST) |
+| ATIQ (CN) | Squeeze sachets (stick-like) | Bounced |
+| NHP (AU) | Fills sticks/sachets; no jelly listed | Not contacted |
+| ASEED BREW (JP), Nawon (VN), ARNIFO (TH) | No sticks shown (pouch/drinks) | Low priority for sticks |
+
 12 RFQs emailed 23 Nov 2026 (11 delivered; **ATIQ bounced 26 Nov**); 7 form-only + Kolmar BNH form not yet sent. Replies: Tombow (24 Nov, terms, no price), **Bionutricia round 2 (30 Nov: konjac base by default, carrageenan alternative; 15k sachet first run)**, Nam Viet (25 Nov no pouch line; 27 Nov offers 25 to 30 g collagen stick), **Bionutricia (25 Nov, first indicative prices)**, **JoyGlo (27 Nov, MOQ ~8,500/flavour, free samples)**. **Tombow answered 2 Dec 1:08 PM AEDT: carrageenan blend required, konjac on the same line (no cross-contact assurance), artificial flavours only: fails the gel rule; Tombow nudge now dropped. Justin asked Tombow about a konjac-free run 3 Dec 6:42 PM; Tombow 7:17 PM: line cleaned between runs but factory keeps handling konjac; carrageenan + artificial flavours unchanged: decline draft in 2026-12-04-procurement.md.** JoyGlo holding reply 2 Dec 5:56 PM AEDT; **JoyGlo 4 Dec 3:00 PM AEDT confirms in writing no konjac/glucomannan, no carrageenan without approval** (asks if per serve = per pouch; reply draft C in 2026-12-05-procurement.md). 7 follow-ups still unsent (no go from Justin as of 3 Dec); suggest closing them Fri 4 Dec if still no go. **Justin SENT the JoyGlo and Bionutricia replies 29 Nov ~8:13 PM AEDT** (both still ask about a spout pouch: see 29 Nov tear-top ad base in product.md); Nam Viet reply draft still unsent. No new inbound supplier mail 28 to 29 Nov. Orihiro (Justin's own draft, 27 Nov) needs the konjac-free rewording first. Gooday pouches not ordered yet (Justin, 27 Nov) (status 29 Nov 2026, night AEDT: see "Outreach status"). MOQ, cost and lead time marked EST are estimates; others are published by the supplier. Full table and sources: `../daily-bots/reports/2026-11-22-procurement.md`.
 
 ## Shortlist
@@ -57,6 +83,8 @@ RFQ drafts by the Outreach bot, 23 Nov 2026: `../daily-bots/outreach/2026-11-23-
 | Bionutricia | Malaysia | business@bionutricia.com | SENT 23 Nov 2026; **REPLIED 25 Nov 12:32 PM MYT** (Jojo Pang): indicative quote (see RFQ comparison) + 3 PDFs. Gel/konjac, 7 g, collagen not answered. Reply draft in 2026-11-26-procurement.md §3; **Justin SENT the reply 29 Nov 8:12 PM AEDT** (8 questions incl. gel/konjac in writing, 7 g in 30 g sachet, 10 g pouch sample, collagen price, spout pouch cost/MOQ, 10k to 15k sachet pilot, certs, deposit). **REPLIED 30 Nov 5:00 PM MYT**: konjac base by default, carrageenan on request; 7 g OK; collagen OK same price; 15k sachet first run; 50/50 deposit; asks company + delivery details for courier quote. Round-2 Gmail draft ready (PASS), unsent | 1 Dec 2026 |
 | Orihiro (via AU importer Wonders Trading) | Japan | no To address on draft; admin@wonderstrading.info (importer) | Not on the approved outreach list; Justin's own. **Wonders Trading: Justin emailed 27 Nov** (15-min chat on FSANZ labelling and distribution), no reply as of 28 Nov night AEDT. **Orihiro Gmail draft (27 Nov 11:03 PM, unsent, no recipient) asks for a "konjac-based jelly": Compliance FIX** (breaks 11 Nov gel rule). Konjac-free rewording ready in ../daily-bots/reports/2026-11-28-compliance.md §3 (PASS). Open: Orihiro's range is mainly konjac jelly; whether it makes non-konjac jelly is unchecked EST | 28 Nov 2026 |
 
+
+Update 12 Dec 2026, night AEDT (Procurement bot): format now 25 g sticks (Justin 12 Dec). All open drafts flagged for stick rewording; stick-capability table added; JoyGlo draft C rewritten for sticks (unsent). Report: `../daily-bots/reports/2026-12-13-stick-update.md`.
 
 Update 4 Dec 2026, night AEDT (Procurement bot): JoyGlo confirmed konjac-free and no carrageenan without approval (4 Dec), asks if per serve = per pouch: reply draft C. Still awaiting Justin: 7 silent close-out (due Fri 4 Dec), Tombow decline, Bionutricia + Nam Viet Gmail drafts unsent, Orihiro konjac-free fix. Fibre/greens figures differ between product.md (6 g / ~2 g) and RFQ (7 g / 1 to 1.5 g). Report: `../daily-bots/reports/2026-12-05-procurement.md`.
 

@@ -2,6 +2,8 @@
 
 Nutritionist bot, 23 Nov 2026. **This is a proposal. Justin decides** (open item in [decisions.md](decisions.md)). It is general information, not medical advice. Facts are dated and linked. EST means an estimate (no supplier quote or lab result yet). FX EST: A$1 = US$0.65 = ฿23.5 = CA$0.91. All web sources were checked on 23 Nov 2026. Safety review by ingredient (who should avoid, drug timing): `../daily-bots/reports/2026-11-22-nutritionist.md`. Summary report: `../daily-bots/reports/2026-11-23-nutritionist.md`.
 
+> **12 Dec 2026:** format is now a 25 g stick, 1 stick per serve. See "25 g stick (12 Dec)" at the end for current per-stick amounts. The tables below (30 g stick, 120 g pouch) are kept as history.
+
 ## The answer in brief
 
 | Per serve (label value) | **Fibre + greens, green apple** | **Collagen + Kakadu plum, peach** |
@@ -217,3 +219,40 @@ Verify every figure against the packs arriving 26 Nov. Detail and sources: `../d
 - FSANZ Schedule 4 (S4-3, checked 7 Dec 2026 on [legislation.gov.au](https://www.legislation.gov.au/F2015L00474/2024-10-29/2024-10-29/text/original/epub/OEBPS/document_1/document_1.html)) per serving: fibre claim ≥2 g; "good source" ≥4 g; "excellent source" ≥7 g. "Contributes to regular laxation" only needs the ≥2 g general condition. No tier above 7 g.
 - 6 g gets "good source" only, the same claim as 4 g. 7 g is the only step that adds a claim ("excellent source"), and it also beats Physician's Choice (6 g) on the pack number. Cost difference is about A$0.01 to 0.02 a serve EST.
 - Recommendation: **7 g label, design ~7.7 g** (lab results must not fall below 7 g), matching the RFQ and section 3a. Update product.md, the pouch art and claims.md from 6 g if agreed. Any "excellent source of fibre" wording needs Compliance.
+
+## 25 g stick (12 Dec) (Nutritionist bot, 12 Dec 2026; proposal, Justin decides)
+Why: Justin decided 12 Dec 2026 on **25 g jelly sticks, 14 per pack (28-pack also offered)** ([decisions.md](decisions.md)). Sections 3a/3b above used a 30 g stick and a 120 g pouch; they stay as history. All figures EST until factory trials and AU lab tests. Any claim wording below **needs Compliance**.
+
+**Fit check (per 25 g stick)**
+| Active | Ingredient load | % w/w | Verdict |
+|---|---|---|---|
+| 7 g fibre label (design ~7.7 g: 4.5 g RD + 2.5 g acacia + 1.0 g PHGG + pectin + greens fibre) | 8.0 g fibre ingredients; total solids ~10 g | **32% fibre, ~40% solids** (30 g stick was 27% / ~35%) | **Trial-able but high risk.** Above the Jelly Me density (7 g in 30 g, konjac gel). Tombow said ~7 g in 25 g is possible with trials (2 Dec). LM pectin may set too firm or weep; RD-led keeps viscosity low |
+| Greens 1 to 2 g | 1.0 g = 4%; 2.0 g = 8% | | **1.0 g max.** 2 g adds grassy bitterness, olive-brown colour and solids the gel can't carry |
+| 6 g collagen (decided 7 Dec) | 6.0 g peptides; total solids ~7.5 g | **24% collagen, ~30% solids** | **Fits.** In line with Green Monster Premium Collagen 5000 (KR, 20 g stick, 5 g by product name = 25%, EST from name) and above TCI Jellie (3.5 g / 25 g), FANCL (3 g / 20 g), Earth (2.5 g / 10 g). Peptide-gel haze risk rises; gelatin fallback stays |
+
+Stick benchmarks seen 12 Dec (doses not all published): Goli Gut Stik 25 g / 1.7 g fibre; Foodology Coleology Cutting Jelly 25 g (indigestible maltodextrin, g not checked); Hamsoa Popo digestive jelly 20 g × 14 (g not checked); Green Monster Premium Collagen 5000 20 g × 15. Market pattern: fibre sticks mostly well under 7 g; collagen sticks 2 to 5 g. Sources: [Dodoskin Green Monster](https://www.dodoskin.com/collections/inner-beauty/products/newk-green-monster-premium-collagen-5000-15ea), [Yami Coleology](https://www.yami.com/us/en/p/coleology-cutting-jelly-10-sticks-250g-n-diet-jelly-supplement-with-garcinia-cambogia-1200mg-chia-seed-indigestible-maltodextrin/3026247061), [Dodoskin Hamsoa](https://www.dodoskin.com/collections/hamsoa/products/hamsoa-popo-digestive-jelly-20g-x-14-sticks-14-day-supply), plus section 1.
+
+**1 stick vs 2 sticks per serve (fibre)**
+| Option | Per stick | Per serve | FSANZ fibre claim (Sch 4; needs Compliance) | 14-pack lasts | Cost per serve EST | Verdict |
+|---|---|---|---|---|---|---|
+| **A. 1 stick, 7 g (recommended target)** | 7 g label, design 7.7 g | 7 g | "Excellent source" (≥7 g) | 14 days | ingredients A$0.15 | Keeps the 7 Dec recommendation and the two-week pack. Needs a passing texture trial |
+| **B. 1 stick, 4.5 g (fallback)** | 4.5 g label, design 5.0 g (3.0 RD + 1.5 acacia + 0.5 PHGG) | 4.5 g | "Good source" (≥4 g) | 14 days | A$0.11 | Easy gel (~28% solids). Same claim as 6 g. Use if A fails texture or syneresis |
+| C. 2 sticks = 1 serve | 3.5 g label | 7 g | "Excellent source" only if the declared serving is 2 sticks; 1 stick alone = "source" (≥2 g) | **7 days** | ~2× fill and film (Bionutricia sachet US$0.60 to 0.80 each → US$1.20 to 1.60 per serve) | Not recommended: halves the pack, doubles cost per serve, clashes with the 14-day offer |
+
+Collagen: **1 stick = 1 serve, 6 g** (≈5.4 g protein → "source of protein" ≥5 g, needs Compliance). The margin is thin: if the lab nitrogen factor gives under 5.0 g protein, raise to 6.3 g. Two sticks are not needed.
+
+**Recommended per-stick formula (25 g, EST)**
+| Per stick | Fibre + greens, green apple | Collagen + Kakadu plum, peach |
+|---|---|---|
+| Hero | 4.5 g RD + 2.5 g acacia + 1.0 g PHGG → **7 g label** (fallback B: 4.5 g) | **6.0 g bovine collagen peptides** (2 to 5 kDa) |
+| Extras | **1.0 g greens** (spinach, kale, broccoli, spirulina; no wheatgrass) | Kakadu 0.25 g + acerola 0.15 g (≈46 mg vit C at fill; claim 10 mg = 25% RDI until stability data, needs Compliance) |
+| Fruit | green apple concentrate 0.6 g | peach concentrate 1.0 g |
+| Gel | amidated LM pectin 0.35 g (1.4%) + Ca lactate 0.03 g; alt. gellan HA/LA 0.04 + 0.013 g | gellan HA/LA 0.04 + 0.013 g + Ca lactate 0.013 g; fallback gelatin 0.5 g |
+| Acid (pH) | malic/citric/Na citrate ~0.18 g (pH 3.5) | citric/malic/Na citrate ~0.20 g (pH 3.6) |
+| Sweetener | **Reb M 10 mg + monk fruit 5 mg** (same concentration as the 30 g stick; adjust acid/flavour first, not sweetener) | Reb M 10 mg + monk fruit 5 mg |
+| Flavour | green apple 0.12 g | peach (+ vanilla) 0.13 g |
+| Water | to 25 g (~14.9 g) | to 25 g (~17.1 g) |
+| Sugars / energy | <1 g / ~74 kJ (18 kcal) | <1 g / ~105 kJ (25 kcal) |
+| Ingredients EST | **A$0.15** (B: A$0.11) | **A$0.21** |
+
+**Ask factories for:** a two-level fibre sample (7 g and 4.5 g in 25 g), squeeze force through the stick, syneresis at 4/25/30/40 °C over 12 weeks, and the collagen stick in gellan vs gelatin side by side. Fibre by AOAC 2009.01/2011.25; protein by Kjeldahl/Dumas (section 5). Update product.md, claims.md and the stick art once a level is chosen.
