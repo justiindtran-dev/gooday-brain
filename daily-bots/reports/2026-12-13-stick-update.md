@@ -65,3 +65,20 @@ Night run Sat 12 Dec (Melbourne). Nothing sent, ordered or posted; no Gmail draf
 3. Compliance to check claim wording once a fibre level is chosen.
 
 Sources (12 Dec searches): [Green Monster Collagen 5000, Dodoskin](https://www.dodoskin.com/collections/inner-beauty/products/newk-green-monster-premium-collagen-5000-15ea), [Coleology Cutting Jelly, Yami](https://www.yami.com/us/en/p/coleology-cutting-jelly-10-sticks-250g-n-diet-jelly-supplement-with-garcinia-cambogia-1200mg-chia-seed-indigestible-maltodextrin/3026247061), [Hamsoa Popo jelly, Dodoskin](https://www.dodoskin.com/collections/hamsoa/products/hamsoa-popo-digestive-jelly-20g-x-14-sticks-14-day-supply).
+
+## Compliance check (13 Dec evening)
+Compliance bot. Checked against `../../brain/claims.md` (gel rule 11 Nov, supplier-email rules) and `../../brain/formulation.md` "25 g stick (12 Dec)". Drafts above are unchanged; apply the fixes below before Justin approves. Nothing sent.
+
+**Amounts:** all match formulation.md (7 g fibre from RD + acacia + PHGG, 4.5 g fallback, 1.0 g greens, 6 g bovine collagen peptides, Kakadu + acerola, Reb M + monk fruit, 25 g stick, 1 stick = 1 serve, 14 and 28 per box). **No health or nutrition claims, no order, price or deposit promised** (asking for an indicative price and MOQ is fine). **No personal IDs** (first names only).
+
+| Draft | Mark | Why / exact fix |
+|---|---|---|
+| New JoyGlo draft | **FIX** | Question 1 leaves the gel open ("or other"); the enquiry itself must ask for a konjac-free gel. Replace `1. Which gelling agent you would use in the stick (pectin, gellan or other)?` with `1. Which konjac-free gelling agent you would use in the stick (pectin or gellan; no konjac, glucomannan or carrageenan, as you confirmed)?` Everything else PASS. |
+| Bionutricia round 2 | **FIX** | Konjac is their default, so say konjac-free outright. Replace the note with: "We've moved to a 25 g stick sachet (no pouch needed): please quote 7 g fibre (and 4.5 g) and 6 g collagen per 25 g sachet, in a konjac-free pectin or gellan gel (no konjac or glucomannan)." |
+| Nam Viet D2 | **FIX** | No gel ask, and their gel is unknown. Replace the note with: "Your 25 to 30 g jelly stick suits us: we'd like samples at 25 g with 6 g collagen, plus a fibre version with about 7 g fibre, both in a konjac-free gel (pectin or gellan; no konjac or glucomannan)." ("samples" also stops "we'd like" reading as an order.) |
+| Orihiro (konjac-free fix) | **PASS** | Format line only; the konjac-free ask is in the base draft (keep it). |
+| Tombow decline B | **PASS** | Decline, no ask; mentions konjac only as a reason to rule them out. |
+| Close-out A (7 silent) | **PASS** | Format note only. |
+| Kolmar BNH form + form-only RFQs (Wel-Bloom, TCI, COSMAX, Naturetech, Guangzhou Green Health) | **PASS** | Replaces the pouch line only; keep each form's existing konjac-free gel line. If a form has none, add "konjac-free gel (pectin or gellan; no konjac or glucomannan)". |
+
+No BLOCKs.
