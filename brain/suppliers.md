@@ -2,6 +2,8 @@
 
 > **12 Dec 2026 (Procurement bot): FORMAT CHANGED to 25 g jelly sticks, 14 per pack (28-pack also offered)** ([decisions.md](decisions.md)). **Every open quote request and draft (JoyGlo draft C, Bionutricia round 2, Nam Viet D2, Orihiro konjac-free, Tombow decline B, close-out A to the 7 silent, Kolmar BNH form, form-only RFQs) still assumes 100 to 150 g pouches and must be re-worded for the 25 g stick before sending.** Per-stick targets: 7 g fibre (fallback 4.5 g) + 1.0 g greens; 6 g collagen ([formulation.md](formulation.md) "25 g stick (12 Dec)"). New JoyGlo draft and one-line notes: `../daily-bots/reports/2026-12-13-stick-update.md`.
 
+> **Compliance status of unsent stick drafts (13 Dec 2026 Compliance bot, current; overrides older notes below):** JoyGlo new stick draft FIX, Bionutricia round 2 FIX, Nam Viet D2 FIX (each must ask for a konjac-free gel; exact lines in daily-bots/reports/2026-12-13-stick-update.md). Orihiro konjac-free fix, Tombow decline B, close-out A and form RFQs PASS. All unsent.
+
 ## Stick capability (12 Dec 2026)
 | Supplier | Makes jelly sticks? | Note |
 |---|---|---|

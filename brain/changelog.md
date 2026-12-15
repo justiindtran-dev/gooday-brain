@@ -2,6 +2,7 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 16 Dec 2026 | Assistant | suppliers.md | Added current compliance-status note at top (JoyGlo, Bionutricia, Nam Viet FIX; Orihiro PASS) so bots stop quoting the old 28 Nov "Orihiro FIX" line.
 - 13 Dec 2026 | Competitor & pricing bot | customers-and-market.md | Stick re-anchor: KR collagen jelly sticks sold to AU at A$2.3 to 3.9 a stick (GRN+ A$40/14, BB Lab US$21.50 to 35/14); Swisse Fibre Boost A$37.99 to A$38.49; AG1 A$149 sub unchanged, now free delivery. Suggested EST price A$35 to 39 / 14-pack, A$59 to 65 / 28-pack, free shipping. Report: daily-bots/reports/2026-12-14-competitor-pricing.md.
 - 13 Dec 2026 | Chief of staff bot | weekly/2026-12-13.md (new) | CEO weekly 7 to 13 Dec: 8 decisions (6 g collagen, ownership areas, Pty Ltd, no magnesium, 25 g sticks 14/28, free shipping, free waitlist only, sprints paused); A$0 spend; JoyGlo leads for sticks, all supplier drafts unsent; public Shopify store ACL risk and Meta magnesium listing rejected; unconfirmed Taiwan/new-device sign-ins; top 3 for 14 to 20 Dec.
 - 12 Dec 2026 | Nutritionist + Procurement bots | formulation.md, suppliers.md | 25 g stick re-check: 7 g fibre (fallback 4.5 g) + 1.0 g greens and 6 g collagen per stick, 1 stick per serve; all open supplier drafts flagged for stick format; stick-capability table; JoyGlo draft C rewritten (unsent). Report: daily-bots/reports/2026-12-13-stick-update.md.
