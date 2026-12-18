@@ -30,6 +30,8 @@ Report: `../daily-bots/reports/2026-12-11-legal.md`.
 - **Director IDs:** Justin emailed Kevin on 7 Dec asking him to get his. Status: Kevin pending; Justin's own: unknown. Next 3 steps with owners are at the top of `../daily-bots/legal/registration-answer-sheet.md`.
 
 ### Risk: the Shopify store is public and open for purchase (since 7 Dec)
+**Update 19 Dec 2026 (Assistant, from inbox): Kevin turned the storefront password back on 18 Dec 9:16 PM (Shopify notice). Fix step 1 done; the rest of the list applies again before the store goes public.**
+
 Kevin removed the storefront password on 7 Dec. Gooday has **no product, no company or ABN, no food business registration and no approved claims**, so any order taken now is a legal problem:
 - **ACL s36 (wrongly accepting payment):** it is an offence to accept payment when, at that time, you have no reasonable grounds to believe you can supply within the stated period (or a reasonable time) ([ACCC: wrongly accepting payment](https://www.accc.gov.au/business/selling-products-and-services/small-business-toolkit/pricing-and-unfair-selling-practices/wrongly-accepting-payment)). Today there is no factory, no date and no stock.
 - **ACL s18 and s29 (misleading claims):** product pages that show a product, price, benefits or "in stock" when none exists, or that use unapproved claims (sleep, magnesium, gut or skin benefits, "excellent source of fibre"), can mislead. The FSANZ claim rules apply to online pages too ([claims.md](claims.md)).
