@@ -127,3 +127,4 @@ One line per change: date, who, file, what. Newest at the top.
 - 27 Dec 2026 | Claude | website | From the 26 Dec market research worksheet: 3 hidden blog drafts on dailygooday.com (fibre-habit-on-travel-days, holiday-fibre-packing-tips, fibre-for-runners) and a "Who it's for" homepage section (frequent flyers, holiday-makers, runners), committed to the live theme but not published. Awaiting Justin's go-ahead.
 - 27 Dec 2026 (evening) | CMO bot | brand-strategy.md, ../daily-bots/PLAYBOOK.md | Purpose statement rewritten in Justin's words (enjoy the local food, keep up your fibre).
 - 27 Dec 2026 (night) | CMO bot | brand-strategy.md, ../daily-bots/PLAYBOOK.md | Purpose: Justin's healthy living + travel version; Purpose in practice table (packaging and give-back marked PROPOSAL).
+- 27 Dec 2026 (night) | CMO bot | brand-strategy.md, ../brand/branding-template/ | Vision set to Justin's wording; branding template PDF updated.
