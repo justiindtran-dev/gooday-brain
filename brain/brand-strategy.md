@@ -16,9 +16,23 @@ How the iceberg works: the part under the water (sections 1 to 2) is internal: w
 
 Big brands are remembered for the change they want to make, not the thing they sell: Google organises the world's information, Nike brings inspiration to every athlete, Apple makes technology simple, Always builds girls' confidence. Gooday's version:
 
-> **Purpose statement:** Gooday exists so people can enjoy the food of every country they travel to and still keep up their daily fibre. Looking after yourself matters more than ever, and it shouldn't cost you the trip.
+> **Purpose statement (Justin's working version, 27 Dec 2026, still being weighed):** Gooday promotes healthy living and travel. We want people to be able to travel and enjoy the food while keeping a healthy lifestyle.
 
-**In Justin's words (27 Dec 2026):** the positive impact is that when people travel, they can enjoy the food in that country and also keep up their fibre intake, which matters because being healthy is more important than ever. This is the source of the purpose statement above; if they disagree, his words win.
+**Source:** Justin, 27 Dec 2026 (two messages: "enjoy the food in that specific country, and ... keep up their fiber intake"; then "promote healthy living and travels"). His words win over this page.
+
+### Purpose in practice: what we sell and how we operate
+Purpose only builds loyalty when it shows up in the product and the business (Lush, Loving Earth and Who Gives a Crap tie theirs to what they make and how they run). For Gooday:
+
+| Where | How the purpose shows up | Status |
+|---|---|---|
+| **What we sell** | A fibre jelly stick built for travel: no water, no shaker, fits a pocket, no fridge (target). The product *is* the purpose: enjoy the trip, keep the healthy habit. | Live (concept) |
+| **Taste** | We chose 5 g over 6 g fibre because the 6 g berry sample was too grainy (20 Dec). Healthy has to be enjoyable or people drop it. | Leaning, not decided |
+| **Honest label** | Every amount printed, no blends, targets called targets, no health hype. Healthy living means trusting what you eat. | Rule (claims.md) |
+| **Packaging** | Proposal: a recyclable paper carton and ask suppliers for a recyclable or lower-plastic stick film, with "pop the carton in the recycling" on the box. Travellers see the waste the world's beaches carry. | PROPOSAL (ask in the supplier batch) |
+| **Content and community** | Real founder trips and local food, travel creators, later run clubs and race travel. We celebrate local food cultures, never mock or "warn" about them. | Live (site story) |
+| **Giving back** | Proposal only, for after launch: a small give-back tied to travel and food, e.g. a set amount per box to a food-security or clean-water charity in the countries our customers visit. Must be real, audited and never used before it starts (ACCC). | PROPOSAL (founders decide; not before revenue) |
+
+**What attracts the right customers:** people who travel to eat and care about how they feel. Every value-led promise above must be true before we say it: no "eco", "sustainable" or "we donate" claims until it really happens (greenwashing is an ACCC priority).
 
 **The positive change we want to make:**
 - **From all-or-nothing to easy-and-always.** Most people drop their routine the moment life gets busy or they leave home, then feel guilty. We want looking after yourself to be small, portable and guilt-free (as a feeling, never a calorie claim).
@@ -33,7 +47,7 @@ Big brands are remembered for the change they want to make, not the thing they s
 - **Motivates the team:** it's the founders' own story (two mates who travel to eat). It gives a yes/no answer when we're tired and tempted by an off-brand shortcut.
 
 **Purpose test (CMO bot asks this first, of every decision):**
-1. Does this help someone enjoy the food where they travel and still keep up their fibre?
+1. Does this help someone travel and enjoy the food while keeping a healthy lifestyle (and their fibre)?
 2. Would it make a customer trust us more as a travel mate, or less?
 3. Would we still do it if it made slightly less money in the short term? (If the only reason is money and it fails 1 or 2, it's off-brand.)
 
@@ -181,3 +195,4 @@ Colours sampled from the live site screenshot (20 Dec 2026). EST: take the exact
 - 27 Dec 2026, CMO bot: page created (proposal), from the brand iceberg framework.
 - 27 Dec 2026 (evening), CMO bot: purpose section expanded from Justin's "Importance of Brand Purpose" lecture: purpose statement, positive change, customer connection, business case, purpose test.
 - 27 Dec 2026 (evening), CMO bot: purpose statement rewritten around Justin's own words (enjoy the local food, keep up your fibre; health matters more than ever).
+- 27 Dec 2026 (night), CMO bot: purpose updated to Justin's "promote healthy living and travel" version; added "Purpose in practice" (product, taste, label, packaging and give-back proposals) from the Purpose Examples lecture.
