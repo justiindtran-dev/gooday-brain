@@ -12,7 +12,30 @@ How the iceberg works: the part under the water (sections 1 to 2) is internal: w
 
 ## 1. Internal communication: purpose, vision, mission, values
 
-**Purpose (why we exist):** Good habits shouldn't stay home when you leave it. Gooday makes a daily good habit small enough to travel with you.
+### Purpose: why Gooday exists beyond making money
+
+Big brands are remembered for the change they want to make, not the thing they sell: Google organises the world's information, Nike brings inspiration to every athlete, Apple makes technology simple, Always builds girls' confidence. Gooday's version:
+
+> **Purpose statement:** Gooday exists so that looking after yourself never stops you living. We want people to say yes to the trip, the street food and the late night, and still feel like themselves, because the good habit came with them.
+
+**The positive change we want to make:**
+- **From all-or-nothing to easy-and-always.** Most people drop their routine the moment life gets busy or they leave home, then feel guilty. We want looking after yourself to be small, portable and guilt-free (as a feeling, never a calorie claim).
+- **From restriction to eating freely.** Wellness culture tells people to say no. We're on the side of saying yes to the world's food, with your fibre packed.
+- **From a national fibre gap to a daily habit.** 72% of Australian adults don't reach adequate fibre intake (sourced on the site). One stick a day is our small, honest part in closing that gap.
+
+**The connection we want with our customer:** the trusted travel mate. Someone who's done the trip, packed the spare charger and doesn't lecture. Customers should feel "they get how I travel", not "they're telling me what to eat".
+
+**Why it matters for the business (Justin and Kevin):**
+- **Stands out:** every fibre brand sells grams; we sell keeping your routine on the road. That's a reason to choose us that a cheaper gummy can't copy.
+- **Builds loyalty:** a purpose people share ("I travel to eat") turns buyers into the people who post their trips with a stick in the bum bag. That's our UGC and creator engine.
+- **Motivates the team:** it's the founders' own story (two mates who travel to eat). It gives a yes/no answer when we're tired and tempted by an off-brand shortcut.
+
+**Purpose test (CMO bot asks this first, of every decision):**
+1. Does this help someone keep a good habit while living freely, especially on the move?
+2. Would it make a customer trust us more as a travel mate, or less?
+3. Would we still do it if it made slightly less money in the short term? (If the only reason is money and it fails 1 or 2, it's off-brand.)
+
+**Short form for daily use:** Good habits shouldn't stay home when you leave it. Gooday makes a daily good habit small enough to travel with you.
 
 **Vision (where we're going):** Looking after yourself fits in your pocket, wherever you are. Gooday becomes the brand Australians pack for every trip, then the go-to on-the-go wellness brand across Asia and the US.
 
@@ -154,3 +177,4 @@ Colours sampled from the live site screenshot (20 Dec 2026). EST: take the exact
 
 ## Change log for this page
 - 27 Dec 2026, CMO bot: page created (proposal), from the brand iceberg framework.
+- 27 Dec 2026 (evening), CMO bot: purpose section expanded from Justin's "Importance of Brand Purpose" lecture: purpose statement, positive change, customer connection, business case, purpose test.
