@@ -2,6 +2,7 @@
 
 One line per change: date, who, file, what. Newest at the top.
 
+- 27 Dec 2026 | Chief of staff bot | weekly/2026-12-27.md (new) | CEO weekly 21 to 27 Dec: Christmas week, nothing moved; supplier batch missed pre-Christmas; top 3 for 28 Dec to 3 Jan: drafts ready to send 4 Jan, security pass, launch price + fibre amount.
 - 20 Dec 2026 | Chief of staff bot | weekly/2026-12-20.md (new) | CEO weekly 14 to 20 Dec: no decisions, A$0 spend, no supplier sends; store password back on; 3 FIX drafts and sign-ins still open; top 3 for 21 to 27 Dec: supplier batch before Christmas, accounts + Meta, company.
 - 19 Dec 2026 | Assistant | legal.md | Storefront password back on (Kevin, 18 Dec 9:16 PM, Shopify notice): ACL fix step 1 done. Shopify Messaging email access approved; no campaigns until launch wording passes Compliance.
 - 16 Dec 2026 | Assistant | suppliers.md | Added current compliance-status note at top (JoyGlo, Bionutricia, Nam Viet FIX; Orihiro PASS) so bots stop quoting the old 28 Nov "Orihiro FIX" line.
