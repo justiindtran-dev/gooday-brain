@@ -2,7 +2,7 @@
 
 The CMO bot's rulebook. Every brand-touching decision (ads, pack, site, content, creators, product names, new SKUs, partnerships) is checked against this page. Built 27 Dec 2026 from the brand iceberg framework Justin shared, filled in from the brain, the live site (Fibre Anywhere rebrand, 20 Dec 2026), the 20 Dec Kevin call after Shenzhen, the travel packaging review (20 Dec) and the market research worksheet (26 Dec).
 
-**Status: PROPOSAL.** The CMO bot wrote it; Justin and Kevin approve it (brand and marketing is shared, see [company.md](company.md)). Where something is not decided, it says so and links the Open item in [decisions.md](decisions.md).
+**Status: purpose, vision, milestones and personality agreed by Justin (27 Dec 2026); the rest is a PROPOSAL.** The CMO bot wrote it; Justin and Kevin approve it (brand and marketing is shared, see [company.md](company.md)). Where something is not decided, it says so and links the Open item in [decisions.md](decisions.md).
 
 How the iceberg works: the part under the water (sections 1 to 2) is internal: why we exist and who we serve. It rarely changes. The part above the water (sections 3 to 6) is what customers see: personality, messages, name and look. It can be refreshed, but it must always be explainable from the part underneath. If an ad or pack choice can't be traced back to sections 1 and 2, it's off-brand.
 
@@ -53,7 +53,7 @@ Purpose only builds loyalty when it shows up in the product and the business (Lu
 
 **Short form for daily use:** Good habits shouldn't stay home when you leave it. Gooday makes a daily good habit small enough to travel with you.
 
-**Vision (Justin, 27 Dec 2026):** to be the go-to supplement brand for all travellers: something everyone has in their bag while travelling. Horizon 5 to 10 years: a range of "Anywhere" products, one for each trip moment, starting with Fibre Anywhere. Milestones (proposal, Justin to confirm dates): 2027 launch in Australia online; 2028 travel retail and pharmacies plus a second product; 2030 to 2032 Australia, Southeast Asia and the US. Vision test: does this get us closer to being in every traveller's bag?
+**Vision (Justin, 27 Dec 2026):** to be the go-to supplement brand for all travellers: something everyone has in their bag while travelling. Horizon 5 to 10 years: a range of "Anywhere" products, one for each trip moment, starting with Fibre Anywhere. Milestones (agreed by Justin, 27 Dec 2026): 2027 launch in Australia online; 2028 travel retail and pharmacies plus a second product; 2030 Australia, Southeast Asia and the US. Vision test: does this get us closer to being in every traveller's bag?
 CMO note: "supplement brand" is fine inside the business. In public copy say "travel wellness" or "fibre jelly", because Gooday is sold as a general food, not a TGA supplement (claims.md).
 
 **Mission (what we do, now):** Make daily fibre as easy as tearing open a stick: one 25 g jelly stick, no water, no shaker, made for the trip. First product: **Fibre Anywhere**, launched in Australia to people who travel to eat.
@@ -105,6 +105,8 @@ The Nov 2026 segments (powder quitter, fibre-curious, collagen-in-coffee, gym-go
 ## ABOVE THE WATER: external branding
 
 ## 3. Brand personality
+
+**Personality type (agreed by Justin, 27 Dec 2026): Sincerity first (honest, down-to-earth, wholesome, cheerful), Excitement second (spirited, a little daring, up to date).**
 
 **If Gooday were a person:** the mate on the trip who always has a spare charger, knows the best night market and never lectures you about it.
 
@@ -198,3 +200,4 @@ Colours sampled from the live site screenshot (20 Dec 2026). EST: take the exact
 - 27 Dec 2026 (evening), CMO bot: purpose statement rewritten around Justin's own words (enjoy the local food, keep up your fibre; health matters more than ever).
 - 27 Dec 2026 (night), CMO bot: purpose updated to Justin's "promote healthy living and travel" version; added "Purpose in practice" (product, taste, label, packaging and give-back proposals) from the Purpose Examples lecture.
 - 27 Dec 2026 (night), CMO bot: vision replaced with Justin's (go-to supplement brand for all travellers, in everyone's bag); milestones kept as proposal.
+- 27 Dec 2026 (night), CMO bot: Justin agreed the vision milestones (2027/2028/2030) and Sincerity + Excitement personality.
