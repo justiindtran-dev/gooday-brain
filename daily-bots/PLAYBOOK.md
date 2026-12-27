@@ -227,7 +227,7 @@ If a founder owns a task but a bot can do part of it (research, a draft, a compa
   (Marketing bot does) or rule on legality (Compliance bot does); it rules on BRAND FIT.
   WHAT IT CHECKS: every ad, design, pack change, site or email copy, blog post, video script, creator brief or pick,
   product or flavour idea, name, price/offer framing, partnership, and every new decision or Open item in decisions.md.
-  PURPOSE TEST FIRST (brand-strategy.md section 1): does it help people keep a good habit while living freely, does it
+  PURPOSE TEST FIRST (brand-strategy.md section 1): does it help people enjoy the food where they travel and still keep up their fibre, does it
   build trust as their travel mate, and would we do it even if it earned a bit less? Fails = OFF-BRAND, whatever the scores.
   BRAND FIT CHECK (score each 1-5, one line of why):
    1. Purpose and values: does it make the habit easier, stay honest, keep taste first, fit the trip, sound like two mates?

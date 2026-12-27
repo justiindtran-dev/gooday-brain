@@ -123,3 +123,6 @@ One line per change: date, who, file, what. Newest at the top.
 
 - 27 Dec 2026 | CMO bot (new) | brand-strategy.md (new), brand.md, README.md, decisions.md, ../daily-bots/PLAYBOOK.md | Brand iceberg filled in for Gooday / Fibre Anywhere (proposal); look and voice moved from brand.md; 4 Open items added (approve strategy, record travel positioning, Fibre Anywhere TM check, hide collagen on site); CMO bot added to the playbook. First check: daily-bots/reports/2026-12-27-cmo.md
 - 27 Dec 2026 (evening) | CMO bot | brand-strategy.md, ../daily-bots/PLAYBOOK.md | Purpose section expanded (purpose statement, positive change, connection, purpose test); CMO runs the purpose test before the brand fit check.
+
+- 27 Dec 2026 | Claude | website | From the 26 Dec market research worksheet: 3 hidden blog drafts on dailygooday.com (fibre-habit-on-travel-days, holiday-fibre-packing-tips, fibre-for-runners) and a "Who it's for" homepage section (frequent flyers, holiday-makers, runners), committed to the live theme but not published. Awaiting Justin's go-ahead.
+- 27 Dec 2026 (evening) | CMO bot | brand-strategy.md, ../daily-bots/PLAYBOOK.md | Purpose statement rewritten in Justin's words (enjoy the local food, keep up your fibre).

@@ -16,7 +16,9 @@ How the iceberg works: the part under the water (sections 1 to 2) is internal: w
 
 Big brands are remembered for the change they want to make, not the thing they sell: Google organises the world's information, Nike brings inspiration to every athlete, Apple makes technology simple, Always builds girls' confidence. Gooday's version:
 
-> **Purpose statement:** Gooday exists so that looking after yourself never stops you living. We want people to say yes to the trip, the street food and the late night, and still feel like themselves, because the good habit came with them.
+> **Purpose statement:** Gooday exists so people can enjoy the food of every country they travel to and still keep up their daily fibre. Looking after yourself matters more than ever, and it shouldn't cost you the trip.
+
+**In Justin's words (27 Dec 2026):** the positive impact is that when people travel, they can enjoy the food in that country and also keep up their fibre intake, which matters because being healthy is more important than ever. This is the source of the purpose statement above; if they disagree, his words win.
 
 **The positive change we want to make:**
 - **From all-or-nothing to easy-and-always.** Most people drop their routine the moment life gets busy or they leave home, then feel guilty. We want looking after yourself to be small, portable and guilt-free (as a feeling, never a calorie claim).
@@ -31,7 +33,7 @@ Big brands are remembered for the change they want to make, not the thing they s
 - **Motivates the team:** it's the founders' own story (two mates who travel to eat). It gives a yes/no answer when we're tired and tempted by an off-brand shortcut.
 
 **Purpose test (CMO bot asks this first, of every decision):**
-1. Does this help someone keep a good habit while living freely, especially on the move?
+1. Does this help someone enjoy the food where they travel and still keep up their fibre?
 2. Would it make a customer trust us more as a travel mate, or less?
 3. Would we still do it if it made slightly less money in the short term? (If the only reason is money and it fails 1 or 2, it's off-brand.)
 
@@ -178,3 +180,4 @@ Colours sampled from the live site screenshot (20 Dec 2026). EST: take the exact
 ## Change log for this page
 - 27 Dec 2026, CMO bot: page created (proposal), from the brand iceberg framework.
 - 27 Dec 2026 (evening), CMO bot: purpose section expanded from Justin's "Importance of Brand Purpose" lecture: purpose statement, positive change, customer connection, business case, purpose test.
+- 27 Dec 2026 (evening), CMO bot: purpose statement rewritten around Justin's own words (enjoy the local food, keep up your fibre; health matters more than ever).
