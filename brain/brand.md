@@ -13,11 +13,7 @@
 - gooday.com taken (1999). gooday.com.au taken (Gooday AI booking app, Sydney). Options: getgooday.com, gooday.au (unchecked).
 - Instagram/TikTok handles: not checked by hand yet.
 
-## Look
-- Bright fruit-led pouches: green apple (green/white), grape (teal, may change to purple), peach (peach/cream). Big "6 g fibre" or "5 g collagen" in dark ink.
-- Final designs: `../gooday-launch/pouch-designs/final-with-critique/`
+## Look and voice
+**Moved to [brand-strategy.md](brand-strategy.md) (27 Dec 2026)**, sections 3 and 6: Fibre Anywhere travel look (navy, sky blue, sunset pink, Plus Jakarta Sans, squares and straight lines, plane), and the voice rules. The CMO bot checks brand fit against it.
 
-## Voice
-- Warm, a bit Aussie, adult (not cute-mascot). "One easy daily habit." Against powders, shakers and grey tubs, never against named brands.
-- Lead story: gut/fibre and "the easy treat".
-- Everything must pass [claims.md](claims.md).
+Superseded (kept for history, don't use for new work): bright fruit-led pouches (green apple, grape, peach), big "6 g fibre" / "5 g collagen"; voice "warm, a bit Aussie, adult; one easy daily habit; lead story gut/fibre and the easy treat". Everything must still pass [claims.md](claims.md).

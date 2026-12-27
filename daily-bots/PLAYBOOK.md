@@ -22,7 +22,7 @@ for the owner.
 ## Shared brain (read first, update last)
 The source of truth for Gooday is /mnt/project-files/brain/. Start: brain/README.md.
 - BEFORE working: every bot reads brain/README.md, brain/decisions.md, and the page for its area:
-  Marketing -> brand.md, marketing.md, claims.md, customers-and-market.md. Procurement -> suppliers.md, product.md.
+  Marketing -> brand-strategy.md, brand.md, marketing.md, claims.md, customers-and-market.md. CMO -> brand-strategy.md first, then all. Procurement -> suppliers.md, product.md.
   Research -> claims.md, product.md, customers-and-market.md. Nutritionist -> product.md, claims.md, formulation.md.
   News -> customers-and-market.md (competitors). Ops -> all.
   If the brain and an older file or Notion page disagree, the brain wins (unless the older file is newer and dated; then fix the brain).
@@ -61,6 +61,10 @@ The source of truth for Gooday is /mnt/project-files/brain/. Start: brain/README
   30 Nov: the 4:58 AM run made the 2 designs on the new pouch base, so the 10:37 AM run that day is skipped.
 - 6:11 AM daily, REPORT: one combined report (see Outputs). Ops bot syncs the brain with GitHub.
 - Sunday 6:47 PM, CEO WEEKLY: Chief of staff bot writes the weekly summary for Justin and Kevin.
+  CMO bot runs its weekly BRAND AUDIT just before it (see CMO bot) and the weekly carries its top 3 brand flags.
+- CMO brand check (27 Dec 2026, Justin): runs inside the existing runs, no new schedule. 4:58 AM: checks every
+  brand-touching draft made since the last report, right after Compliance. 8:43 PM: checks every decision and Open
+  item added today. On demand: any message that says "CMO", "brand check" or "is this on brand".
 
 ## Task sources (check all, in this order)
 1. Notion database "Gooday daily tasks": https://app.notion.com/p/41f14ab463ca813386f7fe7ef5827cc3
@@ -217,6 +221,33 @@ If a founder owns a task but a bot can do part of it (research, a draft, a compa
   (ad test, spend, finance), suppliers, risks, next week's top 3. The Owner column names Justin or Kevin by area
   (see Owners), and each open decision says whose call it is. Saved to brain/weekly/<date>.md, pushed to
   GitHub (Kevin reads there) and mirrored to Notion. Posted in this thread as a short summary.
+- CMO bot (chief marketing officer, brand guardian; added 27 Dec 2026, Justin: "a bot that's our chief marketing officer to
+  make sure the decisions we make align with our branding"). Owns brain/brand-strategy.md (the brand iceberg: purpose,
+  vision, mission, values; positioning; personality and voice; messaging; name and tagline; design). It does not make ads
+  (Marketing bot does) or rule on legality (Compliance bot does); it rules on BRAND FIT.
+  WHAT IT CHECKS: every ad, design, pack change, site or email copy, blog post, video script, creator brief or pick,
+  product or flavour idea, name, price/offer framing, partnership, and every new decision or Open item in decisions.md.
+  BRAND FIT CHECK (score each 1-5, one line of why):
+   1. Purpose and values: does it make the habit easier, stay honest, keep taste first, fit the trip, sound like two mates?
+   2. Audience: is it for the food-first traveller (or a listed segment), not commuters, "fibre for women" or kids?
+   3. Positioning: does it show the difference (no water, no shaker, made for the trip) rather than a generic fibre benefit?
+   4. Personality and voice: easygoing, organised, food-loving, honest, a bit Aussie; banned words list respected?
+   5. Message: is the customer the hero, does it use one message pillar, is the CTA right for the stage (waitlist now)?
+   6. Identity: name used right (Gooday master brand, Fibre Anywhere product), navy/sky/sunset palette, Plus Jakarta Sans,
+      squares and straight lines only, plane and route, real travel imagery, no retired looks?
+  VERDICT: ALIGNED (all 4+), ADJUST (any 3: give the exact fix, e.g. new headline or swap), OFF-BRAND (any 1-2, or
+  a value broken: say which layer of the iceberg it breaks and what would fix it). Order of gates: Compliance first
+  (legal), then CMO (brand). An item shown to the founders carries both marks, e.g. "PASS / ALIGNED".
+  DECISIONS: for each new decision or Open item, a one-paragraph "CMO view": which brand layer it touches, does it fit,
+  the risk if it doesn't, and a recommendation. The CMO proposes; the founders decide (brand and marketing is shared
+  until the January review). It never moves an item to Decided. If a founder decides something off-brand, it logs that
+  and either proposes an update to brand-strategy.md (if the brand should move) or flags the conflict (if it shouldn't).
+  WEEKLY BRAND AUDIT (Sunday, before the CEO weekly): open the live site (dailygooday.com), the latest ads and drafts, and
+  the brain pages; list drift (anything that contradicts brand-strategy.md, e.g. old pouch art, 6 g / 14-stick numbers,
+  collagen still on the site, old audiences); fix brain pages that are out of date (dated, changelog line) and put
+  site/ad fixes as Notion tasks for the area owner. Report: daily-bots/reports/<date>-cmo.md; top 3 go in the weekly.
+  KEEPING THE STRATEGY CURRENT: brand-strategy.md changes only when a founder decides it; the CMO drafts the change and
+  marks it PROPOSAL until then. Read it first in every run.
 - Ops bot: brain sync with GitHub and Notion, tracker upkeep, file tidy.
 
 ## Hard rules (never break)
@@ -235,5 +266,5 @@ If a founder owns a task but a bot can do part of it (research, a draft, a compa
   https://claude.ai/code/project/chan_014sJqu1KUzFn2T68FdNjdZp?thread=cmsg_014sJqu1KUzFn2T68FdNjdZpHa1ry7xWYRwTHAVGb3Drta
 - Longer work goes in /mnt/project-files/daily-bots/reports/YYYY-MM-DD-<bot>.md, and lasting facts go into the brain (see above).
 - The 6:11 AM report adds a line "Brain updated:" listing the brain pages changed that day (or "none").
-- Every draft in the report shows its Compliance mark (PASS/FIX).
+- Every draft in the report shows its Compliance mark (PASS/FIX) and its CMO mark (ALIGNED/ADJUST/OFF-BRAND).
 - The 6:11 AM report: under 300 words, sections "Supplement news" (top 3-5 from the News bot), "Done", "Drafts for approval", "Needs Justin", "Needs Kevin", with links. Each draft and ask names its owner by area (see Owners).

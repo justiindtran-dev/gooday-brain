@@ -12,7 +12,8 @@ Last reviewed: 22 Nov 2026.
 |---|---|---|
 | [company.md](company.md) | Who we are, contacts, accounts, tools and links | Founders |
 | [product.md](product.md) | The two SKUs, spec, gel rule, pack design status | Founders, Nutritionist and Procurement bots |
-| [brand.md](brand.md) | Name, trade mark status, look and voice, backup names | Founders, Marketing bot |
+| [brand-strategy.md](brand-strategy.md) | The brand iceberg: purpose, values, positioning, personality, messaging, name, design. Every brand decision is checked against it | CMO bot proposes, founders approve |
+| [brand.md](brand.md) | Name, trade mark status, domains, backup names | Founders, Marketing bot |
 | [claims.md](claims.md) | What we can and can't say in ads and on pack | Founders, Research bot |
 | [customers-and-market.md](customers-and-market.md) | Who buys, market size, competitors | Research and Marketing bots |
 | [marketing.md](marketing.md) | Ad test, angles, creators, landing pages | Marketing bot |

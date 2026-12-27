@@ -1,0 +1,156 @@
+# Brand strategy (the brand iceberg)
+
+The CMO bot's rulebook. Every brand-touching decision (ads, pack, site, content, creators, product names, new SKUs, partnerships) is checked against this page. Built 27 Dec 2026 from the brand iceberg framework Justin shared, filled in from the brain, the live site (Fibre Anywhere rebrand, 20 Dec 2026), the 20 Dec Kevin call after Shenzhen, the travel packaging review (20 Dec) and the market research worksheet (26 Dec).
+
+**Status: PROPOSAL.** The CMO bot wrote it; Justin and Kevin approve it (brand and marketing is shared, see [company.md](company.md)). Where something is not decided, it says so and links the Open item in [decisions.md](decisions.md).
+
+How the iceberg works: the part under the water (sections 1 to 2) is internal: why we exist and who we serve. It rarely changes. The part above the water (sections 3 to 6) is what customers see: personality, messages, name and look. It can be refreshed, but it must always be explainable from the part underneath. If an ad or pack choice can't be traced back to sections 1 and 2, it's off-brand.
+
+---
+
+## UNDER THE WATER: internal branding
+
+## 1. Internal communication: purpose, vision, mission, values
+
+**Purpose (why we exist):** Good habits shouldn't stay home when you leave it. Gooday makes a daily good habit small enough to travel with you.
+
+**Vision (where we're going):** Looking after yourself fits in your pocket, wherever you are. Gooday becomes the brand Australians pack for every trip, then the go-to on-the-go wellness brand across Asia and the US.
+
+**Mission (what we do, now):** Make daily fibre as easy as tearing open a stick: one 25 g jelly stick, no water, no shaker, made for the trip. First product: **Fibre Anywhere**, launched in Australia to people who travel to eat.
+
+**Values, and what each means when we make a decision:**
+
+| Value | What it means | Decision test |
+|---|---|---|
+| **Easy beats perfect** | The habit only works if it's effortless. One stick, ten seconds, no prep. | Does this add a step, a scoop, a rule or a thing to remember? If yes, rethink. |
+| **Honest on the label** | Every amount printed, no proprietary blends, no hype, no fake proof. Targets are called targets. | Would this survive a sceptical customer and the ACCC reading it? Does it pass [claims.md](claims.md)? |
+| **Taste first** | If it doesn't taste good, nobody keeps the habit. (20 Dec: the 6 g berry sample was too grainy; we leant to 5 g for taste.) | Are we trading taste or texture for a bigger number? Usually don't. |
+| **Made for the trip** | The product, pack and story are built around travel and life on the move. | Does this help someone on a plane, in a hostel, at a night market? Or is it a kitchen-bench product in disguise? |
+| **Two mates, real trips** | Founder-made and travel-tested. Our content is our own travel, not stock lifestyle. | Is this something Justin and Kevin would really do, say or use on a trip? |
+
+---
+
+## 2. Brand positioning: audience, competitors, difference
+
+### Who we serve (in priority order)
+
+| # | Segment | Who | Their problem | Status |
+|---|---|---|---|---|
+| 1 | **Food-first travellers (core)** | Australians 22 to 40 who travel to eat, especially Southeast Asia (Bangkok, Bali, Hanoi, Tokyo, Seoul). Street food, buffets, long flights, odd sleep. | Their usual routine stays at home. Powders need water and a shaker, gummies melt, and there's no fibre on the itinerary. | Primary (20 Dec call) |
+| 2 | **Frequent flyers** | Work and FIFO travellers, people on planes monthly. | Airport food, no routine, carry limited. | Primary (worksheet 26 Dec) |
+| 3 | **Holiday-makers** | One or two big trips a year; pack a "travel kit". | Want to eat everything and feel like themselves. | Secondary (seasonal) |
+| 4 | **Runners and event travellers** | Travel for races and events (founders ran the Melbourne Marathon Festival 10 km). | Want fibre sized like a gel, no water needed. | Later / partnerships with run clubs |
+
+**Who we're not for (now):** daily commuters (too broad, no clear problem, 20 Dec call); the generic "fibre for women" audience (too generic, 20 Dec call); children under 5 (choking warning); anyone looking for weight loss, GLP-1 support or a medicine (see claims).
+
+The Nov 2026 segments (powder quitter, fibre-curious, collagen-in-coffee, gym-goer) in [customers-and-market.md](customers-and-market.md) are kept for reference but are no longer the lead audience.
+
+### Competitors, and how we're different
+
+| Group | Examples | Where they win | Our difference |
+|---|---|---|---|
+| **Travel health** | Travelan, Inner Health Travel Bug, OMNi-BiOTiC Travel, Hydralyte, DayGuard | Own the trip moment; DayGuard proves a single clear use case builds loyal buyers (US$126k/month EST, 20 Dec call) | We're the everyday-habit product for the trip, not a cure. Food, not medicine. |
+| **Fibre staples** | Benefiber On-the-Go, Metamucil, Swisse Fibre Boost gummies (A$1.28 a serve, 13 Dec) | Trusted, cheap, everywhere | Ours is a jelly that needs no water, built and branded for travel, not the pantry. |
+| **Greens powders** | AG1, Grüns, Bloom | Big brands, big habit | No tub, no shaker, no water. Never named in our ads. |
+| **Jelly sticks** | Physician's Choice Fiber Jelly (US), Goli Stik (US), Boots/Kolmar fibre jelly (UK) | Same format. DayGuard also sells a new fibre stick (packaging review, 20 Dec): closest threat, watch it | We own the trip moment for fibre; nobody leads with travel yet (EST, check before saying "first" anywhere: it's a Red comparison claim). |
+
+### Positioning statement
+
+> For Australians who travel to eat, **Fibre Anywhere by Gooday** is the fibre jelly stick that keeps your daily fibre on the itinerary: 5 g fibre (target), no water, no shaker, tear and eat in ten seconds. Unlike powders, pills and gummies made for the kitchen bench, it's made for the trip.
+
+**Reasons to believe (Green claims only):** 5 g fibre per stick (target, still open, see decisions); no water or shaker needed; fits a pocket or bum bag; under 100 ml per stick (no "carry-on friendly"); 10 sticks a box; under 2 g sugar (target); 72% of Australian adults don't reach adequate fibre intake (sourced on site).
+
+---
+
+## ABOVE THE WATER: external branding
+
+## 3. Brand personality
+
+**If Gooday were a person:** the mate on the trip who always has a spare charger, knows the best night market and never lectures you about it.
+
+| Trait | We are | We are not |
+|---|---|---|
+| **Easygoing** | Relaxed, light, quick | Preachy, clinical, "wellness guru" |
+| **Organised** | Calm, prepared, "sorted" | Anxious, fear-led ("don't let your gut ruin your trip") |
+| **Food-loving and curious** | Hungry for the world, celebrates eating freely | Restrictive, diet-talk, guilt |
+| **Honest** | Plain numbers, says "target" when it's a target | Hype, miracle words, fake urgency |
+| **A bit Aussie** | Warm, dry, a little cheeky (G'day in the name) | Ocker slang overload, mascots, childish |
+
+### Voice rules
+
+- **Short, bold, confident.** Two to five word headlines with full stops ("Tear. Eat. Go.", "Eat everything. Pack your fibre."). Founders like bold statements (24 Nov).
+- **Travel language.** Boarding pass, itinerary, gate, carry, packed, on the go. Use it, don't overdo it (one travel metaphor per piece).
+- **Talk about the trip, not the body.** Write "for people who travel to eat", never "you're bloated" or "struggling with...". Meta rule and [claims.md](claims.md).
+- **Australian spelling.** Fibre, flavour, colour.
+- **Words we use:** easy, sorted, packed, anywhere, daily, real, tear, squeeze, on the go, no water, no shaker.
+- **Words we never use:** detox, cleanse, flat tummy, guilt-free, miracle, cure, travel constipation, "carry-on friendly", gut fix, any drug name, competitor names, "coming soon", "on its way", "restock", "sold out" (until a supplier and date are confirmed, say "Waitlist open" or "The first batch is waitlist only"; Justin asked to replace "In development" on the site, 22 Dec).
+
+---
+
+## 4. Brand messaging (told from the customer's side)
+
+The customer is the hero; Gooday is the guide.
+
+| Story beat | Gooday |
+|---|---|
+| **Hero and want** | A traveller who wants to eat everything on the trip and still feel like themselves. |
+| **Problem** | Outside: the routine stays at home. Inside: "I'm not organised enough." Philosophy: looking after yourself shouldn't need a kitchen. |
+| **Guide** | Two mates from Melbourne who travel to eat and built the fix they wanted (empathy + proof). |
+| **Plan** | Tear. Eat. Go. One stick a day, no water. |
+| **Call to action** | Now: join the free waitlist ("Get first boarding"). After launch: grab a box for your next trip. |
+| **Success** | Eat everything. Your fibre's sorted. |
+| **Failure avoided** | Hunting for water and a shaker on a moving bus; leaving your routine behind. |
+
+**One-liner:** Fibre Anywhere is a fibre jelly stick you can eat anywhere: no water, no shaker, made for the trip.
+
+**Message pillars (every piece uses one, not all):**
+1. **Made for travel:** "Your fibre, packed for the trip."
+2. **No water needed:** "No scoop. No shaker. No hunting for water."
+3. **Done in 10 seconds:** "Tear. Eat. Go."
+4. **Eat freely:** "Eat everything. Pack your fibre."
+5. **Honest numbers:** "5 g fibre a stick. Printed on the front." (target until tested)
+
+**Proof we can use:** the 72% fibre stat (with source); real founder trip content; real waitlist count once true. Never invented reviews or numbers.
+
+---
+
+## 5. Name and tagline
+
+| Level | Name | Status |
+|---|---|---|
+| **Master brand** | **Gooday** (g'day + good day) | Working name. Trade mark risk in AU (G'DAY 2192535) and US (GOODDAY pending). Open: keep or switch, see [brand.md](brand.md) and [decisions.md](decisions.md). |
+| **Product name** | **Fibre Anywhere** | Live on the site and pack since 20 Dec 2026. Not yet in Decided in decisions.md. No trade mark check done yet (CMO flag). |
+| **Company (legal)** | "KJ Limited" floated on 20 Dec, not locked | Open. Company name is separate from the brand. |
+
+**Taglines in use:** "Fibre, anywhere." (sign-off) and "Your fibre, packed for the trip." (hero subline).
+**Recommended system:** sign-off **"Fibre, anywhere."**; hero line **"Your fibre, packed for the trip."**; seasonal or campaign lines rotate under those (e.g. "Eat everything. Pack your fibre.").
+
+**Naming rule for future products:** "[Benefit] Anywhere" or another on-the-go name under the Gooday master brand, so the travel promise carries across the range (e.g. a collagen stick would need its own trip moment, or it doesn't fit).
+
+---
+
+## 6. Brand design
+
+Colours sampled from the live site screenshot (20 Dec 2026). EST: take the exact values from the Shopify theme settings before print.
+
+| Role | Colour | Hex (EST) |
+|---|---|---|
+| Ink, logo, headlines, stat band | Deep navy | #17266B |
+| Sky (main background) | Pale sky blue | #CCDEF8 |
+| Sunset blend | Lilac pink | #E9D7F0 |
+| Accent (numbers, highlights) | Sunset pink | sample from theme |
+| Flavour colour | Mixed Berry purple | sample from theme |
+| Possible accent (packaging review 20 Dec, not agreed) | Orange | n/a |
+
+- **Typography:** Plus Jakarta Sans everywhere (matches the pack). Bold for headlines, regular for body.
+- **Logo:** lowercase "gooday" wordmark with the smile, navy. Centred and more prominent on the box (20 Dec call).
+- **Shapes:** squares and straight lines only. No circle badges or round icons (Justin, 20 Dec). Boarding-pass panels, route lines and ruled boxes are on-brand.
+- **Hero graphic:** the plane, big (about a third of the box width), on a straight route line.
+- **Imagery:** real travel moments (street food, airports, hostels, bum bags), founders' own trip content, the stick in a hand or pocket. Not studio fruit flat lays, not gym, not pantry or kitchen bench.
+- **Pack front must say:** Fibre Anywhere, jelly stick, no water needed, 5 g fibre per stick (target), 10 sticks. Concept renders carry "Concept pack shown" plus the not-on-sale footer ([claims.md](claims.md)).
+- **Retired looks (don't use for new work):** fruit-led tear-top pouches and the green-grape pouch base (29 Nov), peach collagen pouch, magnesium/purple sleep pouch, the round "6 g" badge, saturated solid-field fruit ads from November.
+
+---
+
+## Change log for this page
+- 27 Dec 2026, CMO bot: page created (proposal), from the brand iceberg framework.
