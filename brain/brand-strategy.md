@@ -2,7 +2,7 @@
 
 The CMO bot's rulebook. Every brand-touching decision (ads, pack, site, content, creators, product names, new SKUs, partnerships) is checked against this page. Built 27 Dec 2026 from the brand iceberg framework Justin shared, filled in from the brain, the live site (Fibre Anywhere rebrand, 20 Dec 2026), the 20 Dec Kevin call after Shenzhen, the travel packaging review (20 Dec) and the market research worksheet (26 Dec).
 
-**Status: purpose, vision, milestones, mission and personality agreed by Justin (27 Dec 2026); the rest is a PROPOSAL.** The CMO bot wrote it; Justin and Kevin approve it (brand and marketing is shared, see [company.md](company.md)). Where something is not decided, it says so and links the Open item in [decisions.md](decisions.md).
+**Status: purpose, vision, milestones, mission, values and personality agreed by Justin (27 Dec 2026); the rest is a PROPOSAL.** The CMO bot wrote it; Justin and Kevin approve it (brand and marketing is shared, see [company.md](company.md)). Where something is not decided, it says so and links the Open item in [decisions.md](decisions.md).
 
 How the iceberg works: the part under the water (sections 1 to 2) is internal: why we exist and who we serve. It rarely changes. The part above the water (sections 3 to 6) is what customers see: personality, messages, name and look. It can be refreshed, but it must always be explainable from the part underneath. If an ad or pack choice can't be traced back to sections 1 and 2, it's off-brand.
 
@@ -58,15 +58,14 @@ CMO note: "supplement brand" is fine inside the business. In public copy say "tr
 
 **Mission (agreed by Justin, 27 Dec 2026):** We make healthy habits easy to take anywhere, with tasty, honestly labelled products that fit in your bag and need no prep, starting with a daily fibre jelly stick. Purpose is the why (travel and enjoy the food while keeping a healthy lifestyle), vision is the where (in every traveller's bag), mission is the how (healthy products that are easy to travel with). First product: **Fibre Anywhere**, launched in Australia to people who travel to eat.
 
-**Values, and what each means when we make a decision:**
+**Values (agreed by Justin, 27 Dec 2026): Convenience, Adventurous, Bold, Honest.** What each means when we make a decision:
 
 | Value | What it means | Decision test |
 |---|---|---|
-| **Easy beats perfect** | The habit only works if it's effortless. One stick, ten seconds, no prep. | Does this add a step, a scoop, a rule or a thing to remember? If yes, rethink. |
-| **Honest on the label** | Every amount printed, no proprietary blends, no hype, no fake proof. Targets are called targets. | Would this survive a sceptical customer and the ACCC reading it? Does it pass [claims.md](claims.md)? |
-| **Taste first** | If it doesn't taste good, nobody keeps the habit. (20 Dec: the 6 g berry sample was too grainy; we leant to 5 g for taste.) | Are we trading taste or texture for a bigger number? Usually don't. |
-| **Made for the trip** | The product, pack and story are built around travel and life on the move. | Does this help someone on a plane, in a hostel, at a night market? Or is it a kitchen-bench product in disguise? |
-| **Two mates, real trips** | Founder-made and travel-tested. Our content is our own travel, not stock lifestyle. | Is this something Justin and Kevin would really do, say or use on a trip? |
+| **Convenience** | No water, no shaker, no prep. One stick, ten seconds, fits in your bag. | Does this add a step, a scoop, a rule or a thing to remember? If yes, rethink. |
+| **Adventurous** | We're made for the trip and we say yes to the local food. Includes **two mates, real trips**: founder-made, travel-tested, content from our own travel. | Does this help someone on a plane, in a hostel, at a night market? Would Justin and Kevin really do it on a trip? |
+| **Bold** | Big flavour and short, confident lines. Includes **taste first**: if it doesn't taste good, nobody keeps the habit (we chose 5 g fibre over a grainy 6 g, 20 Dec). Bold is how we taste and sound, **never bigger health claims**. | Is the flavour and the line confident? Are we trading taste for a bigger number, or making a bolder claim than claims.md allows? |
+| **Honest** | Every amount printed, no proprietary blends, no hype, no fake proof. Targets are called targets. We only say what's true. | Would this survive a sceptical customer and the ACCC? Does it pass [claims.md](claims.md)? |
 
 ---
 
@@ -202,3 +201,4 @@ Colours sampled from the live site screenshot (20 Dec 2026). EST: take the exact
 - 27 Dec 2026 (night), CMO bot: vision replaced with Justin's (go-to supplement brand for all travellers, in everyone's bag); milestones kept as proposal.
 - 27 Dec 2026 (night), CMO bot: Justin agreed the vision milestones (2027/2028/2030) and Sincerity + Excitement personality.
 - 27 Dec 2026 (night), CMO bot: mission replaced with the agreed wording (healthy habits easy to take anywhere).
+- 27 Dec 2026 (night), CMO bot: values replaced with the agreed four (Convenience, Adventurous, Bold, Honest).

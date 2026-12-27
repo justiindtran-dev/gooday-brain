@@ -230,7 +230,8 @@ If a founder owns a task but a bot can do part of it (research, a draft, a compa
   PURPOSE TEST FIRST (brand-strategy.md section 1): does it help people travel and enjoy the food while keeping a healthy lifestyle, does it
   build trust as their travel mate, and would we do it even if it earned a bit less? Fails = OFF-BRAND, whatever the scores.
   BRAND FIT CHECK (score each 1-5, one line of why):
-   1. Purpose and values: does it make the habit easier, stay honest, keep taste first, fit the trip, sound like two mates?
+   1. Purpose and values: convenient (no added steps), adventurous (made for the trip), bold (big flavour, confident lines,
+      never bigger claims), honest (true, every amount printed)?
    2. Audience: is it for the food-first traveller (or a listed segment), not commuters, "fibre for women" or kids?
    3. Positioning: does it show the difference (no water, no shaker, made for the trip) rather than a generic fibre benefit?
    4. Personality and voice: easygoing, organised, food-loving, honest, a bit Aussie; banned words list respected?

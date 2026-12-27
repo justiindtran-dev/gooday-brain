@@ -130,3 +130,4 @@ One line per change: date, who, file, what. Newest at the top.
 - 27 Dec 2026 (night) | CMO bot | brand-strategy.md, ../brand/branding-template/ | Vision set to Justin's wording; branding template PDF updated.
 - 27 Dec 2026 (night) | CMO bot | brand-strategy.md, decisions.md, ../brand/branding-template/ | Justin agreed vision milestones and personality; recorded in Decided; template page 1 placeholders removed.
 - 27 Dec 2026 (night) | CMO bot | brand-strategy.md, decisions.md, ../brand/branding-template/ | Mission set to the agreed wording.
+- 27 Dec 2026 (night) | CMO bot | brand-strategy.md, decisions.md, ../daily-bots/PLAYBOOK.md, ../brand/branding-template/ | Values set to Convenience, Adventurous, Bold, Honest.
