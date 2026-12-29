@@ -2,6 +2,8 @@
 
 Finance bot, 23 Nov 2026 (status checked 29 Nov 2026). **First indicative price: Bionutricia (MY), 25 Nov** (section 12); no firm quote yet. **JoyGlo (CN), 27 Nov: MOQ ~8,500 pouches/flavour, pouch and freight costs, no jelly price yet** (section 13). Tombow (JP) gave MOQ and terms on 24 Nov, no price (see [suppliers.md](suppliers.md)). Nearly every cost here is still **EST**. Facts with a source are linked. Assumptions: FX A$1 = US$0.65 = ฿23.5 (EST); CNY 1 ≈ A$0.21 (EST). "Unit" means one serve (one stick or one pouch). "Pack" means one bag of 28 (or 14). Mid-points are used where a range exists. Worked model: `../daily-bots/reports/2026-11-23-finance.md`.
 
+**Update 29 Dec 2026 (founder decisions, see [decisions.md](decisions.md)):** the box is now **10 sticks of 25 g, 5 g fibre per stick**; **collagen is on hold**. Section 14 has the 10-stick box economics. Sections 1 to 13 (14 and 28-packs, pouches, collagen) are kept as history. Launch price and whether a bigger box stays are still Open.
+
 **Update 12 Dec 2026 (founder decisions, see [decisions.md](decisions.md)):** format is the **25 g stick**; **14 per pack** is the core offer with a 28-pack also offered; **free shipping on all orders**; free waitlist, no paid pre-orders or deposits for now. Shipping costs in section 2 are updated; the section 3 contribution figures still use the old A$10 / A$7.50 shipping, so take about A$5 off every 28-pack figure and about A$3.50 off every 14-pack figure (EST). Pouch columns are kept for reference only.
 
 ## What this page says
@@ -170,3 +172,41 @@ Source: JoyGlo email 27 Nov 2026 ([suppliers.md](suppliers.md), `../daily-bots/r
 - Lowest cash-at-risk of any option so far (Sand-M stick ≈A$12k unquoted, Tombow A$22k to 31k, Bionutricia pouch A$18k to 23k). Each extra flavour or the collagen SKU adds about A$5k to 9k. A printed pouch would add ≈A$7k to 9k of pouches + ≈A$1k plate per flavour: keep plain + label for the pilot.
 - **Price gate for the indicative ask (D1):** break-even before ads needs ex-works jelly under ≈CNY 4.3 (A$0.90) a pouch; ≥A$14 contribution (the Sand-M pouch level) needs under ≈CNY 1.9 (A$0.41).
 - Sample freight A$190 to 250 sits at the section 9 mid case per supplier; ask whether it covers both SKUs (D1 q5).
+
+## 14. 10-stick box, 5 g fibre (29 Dec 2026; all EST, no stick quote yet)
+Basis: Justin 29 Dec ([decisions.md](decisions.md)): 10 × 25 g sticks per box, 5 g fibre per stick, fibre only (collagen on hold). Fibre ingredients about A$0.12 a stick at 5 g (between the 4.5 g A$0.11 and 7 g A$0.15 figures in [formulation.md](formulation.md)), so landed per stick is about A$0.03 under section 1: **Sand-M-type A$0.33, Taiwan-type A$0.62, NHP-type A$0.95** (sea). Per order: box A$0.80, 3PL A$3.00 + mailer A$0.60, **free shipping about A$10.50** (10 sticks + box ≈ 0.35 kg, Australia Post small parcel EST, check the live rate), payments 2% + 30¢. Price includes GST.
+
+| 10-stick box (incl. GST) | Per stick | Sand-M-type GM · contribution | Taiwan-type | NHP-type |
+|---|---|---|---|---|
+| A$24.95 | A$2.50 | 82% · A$3.68 | 69% · A$0.78 | 55% · −A$2.52 |
+| **A$29.95 (suggested)** | A$3.00 | 85% · **A$8.13** | 74% · **A$5.23** | 62% · A$1.93 |
+| A$34.95 | A$3.50 | 87% · A$12.57 | 78% · A$9.67 | 68% · A$6.37 |
+
+- Shipping is the biggest cost on a single box (about 35% of net revenue at A$29.95). Two boxes in one parcel add only about A$1 to 2 postage EST, so a 2-box order or subscription roughly doubles contribution per parcel. This is the case for keeping (or adding) a bigger box later.
+- At the A$67 CAC per first order in section 4, no single-box first order pays back; repeat orders carry the model, as before.
+- **First-batch cash** scales with sticks, not boxes: JoyGlo's ~8,500 MOQ per flavour = 850 boxes; Tombow-style 37k sticks = 3,700 boxes. Box print MOQ to check with each supplier.
+- Founding travellers perk: it applies to the first 100 paid orders (decided 29 Dec), so its cost is the discount × 100 orders. Size it once the offer wording and price are set.
+
+## 15. First stick quote: ACORN (Guangzhou), 10-stick box (29 Dec 2026; chat quote, indicative)
+Source: group chat with Tomson Huang (ACORN), screenshots from Justin 29 Dec 2026 ([suppliers.md](suppliers.md)). Not a written quote or an order. FX EST A$1 = US$0.65 (same as the rest of this page).
+
+| Per 1,000 boxes | US$ | A$ EST |
+|---|---|---|
+| Product, US$2.65 a box (chat) | 2,650.00 | 4,077 |
+| Freight, 230 kg × US$3.79/kg (chat, 20 Dec) | 871.70 | 1,341 |
+| **Total** | **3,521.70** | **5,418** |
+| **Per box** | **3.52** | **5.42** (A$0.54 a stick) |
+
+Not in these figures (unknown, ask): AU duty (likely 0% under ChAFTA with a certificate of origin, EST), import GST 10% (about A$540, cash only, claimed back on the BAS), customs broker and biosecurity fees, delivery from port or airport to Melbourne, AU lab test (A$1.5k EST, section 9), samples. If printed sticks and box are **not** included, add about A$0.80 a box (section 2).
+
+**Per order at free shipping** (section 14 costs: 3PL A$3.00 + mailer A$0.60, shipping A$10.50, payments 2% + 30¢; box assumed included in the quote):
+| 10-stick box (incl. GST) | GM · contribution | If the box is extra (+A$0.80) |
+|---|---|---|
+| A$24.95 | 76% · A$2.36 | A$1.56 |
+| A$29.95 | 80% · **A$6.81** | A$6.01 |
+| A$34.95 | 83% · A$11.25 | A$10.45 |
+
+- ACORN lands at about A$0.54 a stick, between the Sand-M-type (A$0.33) and Taiwan-type (A$0.62) estimates in section 14, and the whole first batch is about **A$5.4k + GST + fees**, the lowest cash-at-risk so far (JoyGlo pouch pilot A$7k to 11k, section 13).
+- 1,000 boxes = 10,000 sticks. At 230 kg, the freight rate looks like air or express rather than sea; if so, a sea quote could cut the A$1.34 a box.
+- Weight check: 230 g a box vs 250 g of jelly alone in 10 × 25 g sticks. Confirm stick size and fibre per stick before using these numbers for the price.
+
