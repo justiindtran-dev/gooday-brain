@@ -26,7 +26,7 @@ Purpose only builds loyalty when it shows up in the product and the business (Lu
 | Where | How the purpose shows up | Status |
 |---|---|---|
 | **What we sell** | A fibre jelly stick built for travel: no water, no shaker, fits a pocket, no fridge (target). The product *is* the purpose: enjoy the trip, keep the healthy habit. | Live (concept) |
-| **Taste** | We chose 5 g over 6 g fibre because the 6 g berry sample was too grainy (20 Dec). Healthy has to be enjoyable or people drop it. | Leaning, not decided |
+| **Taste** | We chose 5 g over 6 g fibre because the 6 g berry sample was too grainy (20 Dec). Healthy has to be enjoyable or people drop it. | Decided 29 Dec 2026: 5 g per stick (decisions.md) |
 | **Honest label** | Every amount printed, no blends, targets called targets, no health hype. Healthy living means trusting what you eat. | Rule (claims.md) |
 | **Packaging** | Proposal: a recyclable paper carton and ask suppliers for a recyclable or lower-plastic stick film, with "pop the carton in the recycling" on the box. Travellers see the waste the world's beaches carry. | PROPOSAL (ask in the supplier batch) |
 | **Content and community** | Real founder trips and local food, travel creators, later run clubs and race travel. We celebrate local food cultures, never mock or "warn" about them. | Live (site story) |
@@ -97,7 +97,7 @@ The Nov 2026 segments (powder quitter, fibre-curious, collagen-in-coffee, gym-go
 
 > For Australians who travel to eat, **Fibre Anywhere by Gooday** is the fibre jelly stick that keeps your daily fibre on the itinerary: 5 g fibre (target), no water, no shaker, tear and eat in ten seconds. Unlike powders, pills and gummies made for the kitchen bench, it's made for the trip.
 
-**Reasons to believe (Green claims only):** 5 g fibre per stick (target, still open, see decisions); no water or shaker needed; fits a pocket or bum bag; under 100 ml per stick (no "carry-on friendly"); 10 sticks a box; under 2 g sugar (target); 72% of Australian adults don't reach adequate fibre intake (sourced on site).
+**Reasons to believe (Green claims only):** 5 g fibre per stick (decided 29 Dec 2026; target until lab-tested); no water or shaker needed; fits a pocket or bum bag; under 100 ml per stick (no "carry-on friendly"); 10 sticks a box; under 2 g sugar (target); 72% of Australian adults don't reach adequate fibre intake (sourced on site).
 
 ---
 
