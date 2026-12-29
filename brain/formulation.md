@@ -2,6 +2,8 @@
 
 Nutritionist bot, 23 Nov 2026. **This is a proposal. Justin decides** (open item in [decisions.md](decisions.md)). It is general information, not medical advice. Facts are dated and linked. EST means an estimate (no supplier quote or lab result yet). FX EST: A$1 = US$0.65 = ฿23.5 = CA$0.91. All web sources were checked on 23 Nov 2026. Safety review by ingredient (who should avoid, drug timing): `../daily-bots/reports/2026-11-22-nutritionist.md`. Summary report: `../daily-bots/reports/2026-11-23-nutritionist.md`.
 
+> **29 Dec 2026 (Justin):** **5 g fibre per 25 g stick, 10 sticks per box; collagen on hold.** See "5 g stick (29 Dec)" at the end for the current fibre formula. Collagen sections stay on file for a restart.
+>
 > **12 Dec 2026:** format is now a 25 g stick, 1 stick per serve. See "25 g stick (12 Dec)" at the end for current per-stick amounts. The tables below (30 g stick, 120 g pouch) are kept as history.
 
 ## The answer in brief
@@ -256,3 +258,22 @@ Collagen: **1 stick = 1 serve, 6 g** (≈5.4 g protein → "source of protein" �
 | Ingredients EST | **A$0.15** (B: A$0.11) | **A$0.21** |
 
 **Ask factories for:** a two-level fibre sample (7 g and 4.5 g in 25 g), squeeze force through the stick, syneresis at 4/25/30/40 °C over 12 weeks, and the collagen stick in gellan vs gelatin side by side. Fibre by AOAC 2009.01/2011.25; protein by Kjeldahl/Dumas (section 5). Update product.md, claims.md and the stick art once a level is chosen.
+
+## 5 g stick (29 Dec) (current; amounts decided by Justin 29 Dec 2026, blend is a proposal until samples)
+Decided ([decisions.md](decisions.md)): 25 g stick, 1 stick = 1 serve, **5 g dietary fibre per stick**, 10 sticks per box, **collagen on hold**. This closes the 7 g target / 4.5 g fallback choice in "25 g stick (12 Dec)" above.
+
+| Per 25 g stick | Amount (EST until trials and AU lab tests) |
+|---|---|
+| Fibre label | **5 g** |
+| Fibre design (overage so lab results stay ≥5 g) | about **5.5 g**: 3.3 g resistant dextrin + 1.6 g acacia gum + 0.6 g PHGG (scaled from the 4.5 g fallback blend) |
+| Greens | about 1.0 g (spinach, kale, broccoli, spirulina; no wheatgrass), proposal |
+| Gel | Amidated LM pectin + calcium (alt. gellan). No konjac, glucomannan or carrageenan |
+| Sweetener | Stevia Reb M + monk fruit. No erythritol, no sucralose |
+| Load | about 22% fibre, about 32% solids: **fits** (between the 4.5 g "easy gel" and the 7 g high-risk case) |
+| Energy / sugars | about 15 to 18 kcal / under 1 g |
+| Ingredients | about A$0.12 a stick |
+
+- **Claims it allows** (FSANZ Sch 4; needs Compliance): "good source of fibre" (≥4 g per serve); "fibre contributes to regular laxation". Not "excellent source" (needs ≥7 g). A 10-stick box is 50 g fibre in total.
+- **Why 5 g:** taste first. The 6 g berry sample was too grainy (20 Dec Kevin call, brand-strategy.md); 5 g keeps the "good source" claim with an easier gel.
+- **Ask every factory** for a squeeze and syneresis check on samples at 5 g. Supplier drafts: `../daily-bots/outreach/2027-01-04-supplier-batch.md`.
+
