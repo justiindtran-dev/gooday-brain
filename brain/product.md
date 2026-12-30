@@ -7,14 +7,14 @@
 | | Fibre Anywhere (launch product) |
 |---|---|
 | Format | **25 g squeezable jelly stick**, 1 stick = 1 serve (format decided 12 Dec 2026) |
-| Box | **10 sticks per box** (29 Dec 2026; replaces the 12 Dec 14-stick core offer). Whether a bigger box stays: **Open** |
+| Box | **10 sticks per box** (29 Dec 2026). Sold as 1, 2 or 3 boxes (30 Dec 2026, see Price) |
 | Hero | **5 g dietary fibre per stick** (29 Dec 2026; design about 5.5 g so lab results stay at or above 5 g). Resistant dextrin + acacia gum + PHGG ([formulation.md](formulation.md)). Supports "good source of fibre" (≥4 g), needs Compliance |
 | Extras | About 1 g greens powder in the current formula (proposal, not decided) |
 | Energy / sugar | About 15 to 18 kcal EST; under 2 g sugar target; stevia (Reb M) + monk fruit |
 | Gel | Pectin or gellan (vegan). No konjac, glucomannan or carrageenan |
 | Flavours | Blog images (22 Dec) show mixed berry and white peach; not in decisions.md yet, so confirm before print |
 | Shelf life ask | 12 months, no fridge |
-| Price | **Open.** Suggested EST A$29.95 a box (finance.md section 14); free shipping on all orders (12 Dec) |
+| Price | **The Getaway** 1 box / 10 sticks **A$29.95**; **The Travel Buddy** 2 boxes / 20 sticks **A$54.95**; **The Long Haul** 3 boxes / 30 sticks **A$74.95**; free shipping on all (decided 30 Dec 2026). In Shopify, **not public during the waitlist** |
 | Launch perk | "First 100 founding travellers" = the **first 100 orders**, not sign-ups (29 Dec). Offer wording in its own thread, needs Compliance |
 
 ## On hold: collagen line (29 Dec 2026)
@@ -31,9 +31,9 @@ Two lines were planned: fibre + greens (green apple, grape; 6 g then 7 g fibre, 
 
 ## Open product questions
 - ~~Format~~: decided 12 Dec 2026, 25 g stick. See [decisions.md](decisions.md).
-- ~~Bag size~~: decided 29 Dec 2026, 10 sticks per box (was 14 + 28 on 12 Dec). Bigger box: still open.
+- ~~Bag size~~: decided 29 Dec 2026, 10 sticks per box (was 14 + 28 on 12 Dec). Sold as 1, 2 or 3 boxes (30 Dec).
 - ~~Fibre amount~~: decided 29 Dec 2026, 5 g per stick.
-- Launch price (open, decisions.md 29 Dec).
+- ~~Launch price and box sizes~~: decided 30 Dec 2026 (Getaway / Travel Buddy / Long Haul).
 - Flavours for Fibre Anywhere (site shows mixed berry and white peach; confirm).
 - Collagen source and halal: parked while collagen is on hold.
 
