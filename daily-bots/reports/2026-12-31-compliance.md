@@ -45,3 +45,8 @@ Fibre rule applied: 5 g per stick supports a fibre amount statement ("5 g fibre"
 - FIXes applied with the exact wording: blog lines live (no "waitlist only"; runners post "slips into a running-belt pocket"). Homepage and product page lines saved, live when Justin says go and accepts the Shopify prompt.
 - Founder story (bloating/constipation lines): Justin asked on a card in the website thread (his own words).
 - BLOCK still with Justin: untick Shop, FB & IG and POS channels in Shopify admin (tools can't unpublish them).
+
+## Note for the next site check (31 Dec, 6:20 PM AEDT, from the coordinator)
+- Live theme is now "Gooday - Curbi style (draft)" (published at Justin's request 31 Dec 07:20 UTC); "Gooday - Grüns ideas v3" unpublished. New home page sections and wording: the next Compliance check must read the new theme, not the 30 Dec copy. Founder story, fibre stats, "who it's for" and closing banner are switched off there.
+- New packaging image: /mnt/project-files/brand/packaging/gooday-cartons-berry-peach-2026-12-31.png (check pack wording too).
+- Update (31 Dec, 7:12 PM AEDT): live theme is now "Gooday - Curbi product pages (draft)", id 191064604922 (new home page + restyled product pages). The next site check reads this theme, product pages included.
