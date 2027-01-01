@@ -8,7 +8,7 @@
 |---|---|
 | Format | **25 g squeezable jelly stick**, 1 stick = 1 serve (format decided 12 Dec 2026) |
 | Box | **10 sticks per box** (29 Dec 2026). Sold as 1, 2 or 3 boxes (30 Dec 2026, see Price) |
-| Hero | **5 g dietary fibre per stick** (29 Dec 2026; design about 5.5 g so lab results stay at or above 5 g). Resistant dextrin + acacia gum + PHGG ([formulation.md](formulation.md)). Supports "good source of fibre" (≥4 g), needs Compliance |
+| Hero | **5 g dietary fibre per stick** (29 Dec 2026; design about 5.5 g so lab results stay at or above 5 g). Resistant dextrin + acacia gum + PHGG ([formulation.md](formulation.md)). Supports "good source of fibre" (≥4 g), needs Compliance. **1 Jan 2027: Justin confirmed 5 g for the ACORN recipe** (source, written or lab test, and whether it covers the konjac-free recipe: not stated) |
 | Extras | About 1 g greens powder in the current formula (proposal, not decided) |
 | Energy / sugar | About 15 to 18 kcal EST; under 2 g sugar target; stevia (Reb M) + monk fruit |
 | Gel | Pectin or gellan (vegan). No konjac, glucomannan or carrageenan |
